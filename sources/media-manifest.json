@@ -38,6 +38,44 @@
       "original": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/examples/jump/lagoon.webp",
       "kind": "image",
       "entry": "e01"
+    },
+    {
+      "path": "docs/media/e02-tasteskill-2-6.mp4",
+      "original": "https://video.twimg.com/amplify_video/2133687078315597824/vid/avc1/1280x720/EXaWZFjFAO9m06ra.mp4?tag=29",
+      "kind": "video",
+      "entry": "e02",
+      "title": "TasteSkill v2.6 launch film",
+      "poster": "docs/media/e02-tasteskill-2-6-poster.jpg"
+    },
+    {
+      "path": "docs/media/e02-tasteskill-2-6-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2133687078315597824/img/xs4Cq1Jg1yNSkjLU.jpg",
+      "kind": "poster",
+      "entry": "e02"
+    },
+    {
+      "path": "docs/media/e02-rimshot.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/rimshot.webp",
+      "kind": "image",
+      "entry": "e02"
+    },
+    {
+      "path": "docs/media/e02-tracewell.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/tracewell.webp",
+      "kind": "image",
+      "entry": "e02"
+    },
+    {
+      "path": "docs/media/e02-late-rally.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/late-rally.webp",
+      "kind": "image",
+      "entry": "e02"
+    },
+    {
+      "path": "docs/media/e02-haus-august.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/haus-august.webp",
+      "kind": "image",
+      "entry": "e02"
     }
   ]
 }

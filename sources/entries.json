@@ -24,6 +24,25 @@
         "Codex",
         "Astra 6.3"
       ]
+    },
+    {
+      "id": "e02",
+      "file": "content/e02-tasteskill-v2-6.md",
+      "title": "TasteSkill v2.6: better layouts, a copywriting skill and clean designs",
+      "kind": "Post",
+      "author": "Leon Lin",
+      "handle": "LexnLin",
+      "date": "2026-12-17",
+      "source": "https://x.com/LexnLin/status/2133691072274391499",
+      "cover": "docs/media/e02-tasteskill-2-6-poster.jpg",
+      "summary": "A skill that lets your coding agent design and build websites, portfolios and dashboards, now with a standalone copywriting skill. Launch film, four example sites with their prompts, install commands and the built-in design tools.",
+      "tags": [
+        "Web design",
+        "Skill",
+        "Copywriting",
+        "Claude Code",
+        "Codex"
+      ]
     }
   ]
 }

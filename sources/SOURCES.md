@@ -12,3 +12,12 @@
 
 ## Rights
 All quoted material belongs to its authors. This hub summarises and links.
+
+## e02 · Leon Lin, TasteSkill v2.6 (captured 18 Dec 2026)
+| Source | Method |
+|---|---|
+| [Launch post](https://x.com/LexnLin/status/2133691072274391499) | Apify `xquik/x-tweet-scraper` |
+| Replies | Apify `apidojo/tweet-scraper` returned no results at capture time |
+| Video (60 s, 720p MP4 + poster) | Downloaded by GitHub Actions; speech-to-text pass (`tidytools/audio-transcriber`) found no speech |
+| Four example screenshots | From the creator's repo (`examples/v2.6/launch`), downloaded by GitHub Actions |
+| [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) README, CHANGELOG, SKILL.md files, examples | git clone, read 18 Dec 2026 |
