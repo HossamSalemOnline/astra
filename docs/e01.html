@@ -1,0 +1,325 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cinetic v3: a motion design skill for Codex and Claude Code</title><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0c10;--panel:#11151b;--panel2:#171c24;--line:#252c37;--ink:#eef2f7;--muted:#9aa6b5;
+--accent:#38bdf8;--accent2:#fbbf24;--mustard:#7dd3fc;--cream:#e2e8f0;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#0b2545 0%,transparent 60%),var(--bg);
+color:var(--ink);font:17px/1.7 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--mustard);text-decoration:none}a:hover{text-decoration:underline}
+.nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(14,10,9,.78);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:22px;padding:14px 22px;flex-wrap:wrap}
+.brand{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:19px;color:var(--ink)}
+.brand b{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav a.l{color:var(--muted);font-size:15px;font-weight:500}.nav a.l.on,.nav a.l:hover{color:var(--ink);text-decoration:none}
+.nav .sp{flex:1}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.15;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5vw,56px);margin:.2em 0 .4em}
+h2{font-size:30px;margin:2.2em 0 .6em;padding-top:.4em}
+h3{font-size:22px;margin:1.8em 0 .5em;color:var(--cream)}h4{font-size:18px;margin:1.6em 0 .4em;color:var(--mustard)}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:56px;max-width:1180px;margin:auto;padding:40px 22px 100px}
+.doc{max-width:780px;min-width:0}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
+.toc b{display:block;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.toc a{display:block;color:var(--muted);padding:4px 0;line-height:1.35}.toc a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.toc{display:none}}
+p,li,td{color:#eadcc6;overflow-wrap:anywhere}strong{color:var(--ink)}
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:48px 0}
+blockquote{margin:22px 0;padding:14px 20px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 12px 12px 0;color:var(--muted)}
+blockquote p{margin:.3em 0;color:#e2d3bd}
+code{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:.88em;background:var(--panel2);border:1px solid var(--line);padding:.1em .4em;border-radius:6px}
+pre{position:relative;background:#120d0c;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;overflow:auto;line-height:1.55}
+pre code{background:none;border:0;padding:0;font-size:13.5px;color:#f1e2cb;white-space:pre-wrap;word-break:break-word}
+.copy{position:absolute;top:10px;right:10px;font:600 12px Inter,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;opacity:.85}
+.copy:hover{opacity:1;border-color:var(--accent)}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:22px 0;font-size:15px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:block;overflow-x:auto}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--panel2);color:var(--cream);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}tbody tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+img{max-width:100%;border-radius:12px}
+figure{margin:30px 0}figure img{display:block;margin:auto;border:1px solid var(--line)}
+figure.video video{display:block;width:100%;border-radius:var(--radius);border:1px solid var(--line);background:#000;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+figure.video.tall video{max-height:78vh;width:auto;max-width:100%;margin:auto}
+figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+figcaption a{font-weight:600}
+.hero{position:relative;border-radius:28px;overflow:hidden;margin:36px 0 18px;border:1px solid var(--line)}
+.hero img{display:block;width:100%;border-radius:0}
+.hero-copy{padding:40px 0 10px;max-width:820px}
+.hero-copy p.lead{font-size:20px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat b{display:block;font:800 30px 'Bricolage Grotesque',Inter,sans-serif;color:var(--ink)}
+.stat span{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:26px 0 10px}
+.card{display:block;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:26px;color:var(--ink);transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);text-decoration:none}
+.card .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.card h3{margin:.4em 0 .3em;color:var(--ink)}.card p{color:var(--muted);margin:0;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:22px}
+.gallery .g{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gallery video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.gallery .g.tall video{aspect-ratio:4/5}
+.gallery .t{padding:12px 14px}.gallery .t b{display:block}.gallery .t span{font-size:13.5px;color:var(--muted)}
+.foot{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center;padding:30px 22px 50px}
+.pill{display:inline-block;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
+
+.entry{display:grid;grid-template-columns:220px 1fr;gap:22px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:18px;color:var(--ink);margin-bottom:18px;transition:.2s}
+.entry:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.entry img{width:100%;height:150px;object-fit:cover;border-radius:14px}
+.entry.nocover{grid-template-columns:1fr}
+.entry .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.entry h3{margin:.3em 0 .4em;color:var(--ink)}.entry p{color:var(--muted);margin:.2em 0 .6em;font-size:15px}
+@media(max-width:700px){.entry{grid-template-columns:1fr}.entry img{height:180px}}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
+.hero-grad{border-radius:28px;border:1px solid var(--line);padding:56px 40px;margin:36px 0 10px;background:radial-gradient(600px 300px at 85% 20%,rgba(56,189,248,.28),transparent 70%),radial-gradient(500px 260px at 10% 110%,rgba(251,191,36,.16),transparent 70%),linear-gradient(180deg,var(--panel2),var(--panel))}
+</style></head><body>
+<nav class="nav"><div class="in"><a class="brand" href="index.html"><b>Astra</b></a><span class="sp"></span><a class="l" href="index.html" title="Home">Home</a><a class="l on" href="e01.html" title="Cinetic v3: a motion design skill for Codex and Claude Code">E01</a><a class="l" href="repos.html" title="All repos">All repos</a><a class="l" href="sources.html" title="Sources">Sources</a></div></nav>
+<div class="layout"><article class="doc"><h1 id="cinetic-v3-a-motion-design-skill-for-codex-and-claude-code">Cinetic v3: a motion design skill for Codex and Claude Code</h1>
+<ul>
+<li><strong>Author:</strong> Leon Lin (<a href="https://x.com/LexnLin">@LexnLin</a>), creator of <a href="https://github.com/Leonxlnx/cinetic">Cinetic</a></li>
+<li><strong>Posted:</strong> Wed 16 Dec 2026, 16:56 UTC</li>
+<li><strong>Source:</strong> <a href="https://x.com/LexnLin/status/2133244776971698626">https://x.com/LexnLin/status/2133244776971698626</a></li>
+<li><strong>Stats at capture (18 Dec 2026):</strong> 606,012 views · 6,206 likes · 269 reposts · 80 quotes · 136 replies · 8,579 bookmarks</li>
+<li><strong>Captured via:</strong> Apify (<code>xquik/x-tweet-scraper</code>). The launch film's captions, credits and the Cinetic repo were read directly from GitHub. The t.co link expands to the video itself.</li>
+</ul>
+<h2 id="the-launch-film">The launch film</h2>
+<figure class="video"><video controls playsinline preload="none" poster="media/e01-cinetic-v3-launch.gif"><source src="media/e01-cinetic-v3-launch.mp4" type="video/mp4"></video><figcaption>60 s, 16:9, with narration and music · <a href="media/e01-cinetic-v3-launch.mp4">MP4 (720p)</a> · <a href="https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.mp4">original 1080p60 (94 MB, creator's repo)</a> · <a href="../sources/cinetic-v3-launch.en.vtt">captions</a> · <a href="../sources/cinetic-v3-launch.credits.md">credits</a></figcaption></figure>
+
+<p>The whole film was made with Cinetic Studio from prompts.</p>
+<h2 id="full-post-text-verbatim">Full post text (verbatim)</h2>
+<p>Meet Cinetic v3, a motion design skill for Codex and Claude Code.</p>
+<h2 id="full-film-transcript-from-the-official-captions">Full film transcript (from the official captions)</h2>
+<table>
+<thead>
+<tr>
+<th>Time</th>
+<th>Narration and sound</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>00:00</td>
+<td><em>[Click. A ball bounces over a funk beat.]</em></td>
+</tr>
+<tr>
+<td>00:03</td>
+<td>Every film you see here started with a prompt.</td>
+</tr>
+<tr>
+<td>00:06</td>
+<td>Meet Cinetic v3, the motion design skill for coding agents.</td>
+</tr>
+<tr>
+<td>00:10</td>
+<td>Just say, "Make the word jump." "And when it lands, add a splash of color."</td>
+</tr>
+<tr>
+<td>00:15</td>
+<td>Whether you're launching a new product, demonstrating a feature like text wrapping, or sharing a quick update, Cinetic can turn a few lines of text into a finished film.</td>
+</tr>
+<tr>
+<td>00:27</td>
+<td>For an explainer, try this. Why don't we see an eclipse every month?</td>
+</tr>
+<tr>
+<td>00:31</td>
+<td>Cinetic writes the script, animates the tilt of the Moon's orbit, and times each cut to the music.</td>
+</tr>
+<tr>
+<td>00:38</td>
+<td>Listen. <em>[Ice cracks. A burner roars.] [Neon buzzes. Water splashes.]</em></td>
+</tr>
+<tr>
+<td>00:44</td>
+<td>You get the source code, too. One word changes the ink.</td>
+</tr>
+<tr>
+<td>00:47</td>
+<td>Use the Cinetic plugin in Codex or Claude Code.</td>
+</tr>
+<tr>
+<td>00:50</td>
+<td><strong>It works best with Astra 6.3, Opus 5.5, or Fable 5.2.</strong></td>
+</tr>
+<tr>
+<td>00:57</td>
+<td><em>[Three notes ring out.]</em></td>
+</tr>
+</tbody>
+</table>
+<blockquote>
+<p><strong>Why it's in this hub:</strong> the creator names <strong>Astra 6.3</strong> first among the models Cinetic works best with, alongside Opus 5.5 and Fable 5.2. The credits note that the model list reflects his preferences.</p>
+</blockquote>
+<h2 id="replies">Replies</h2>
+<p>The reply scraper returned no results for this thread when it was captured on 18 Dec 2026 (136 replies are shown on X). They can be added on the next capture.</p>
+<hr />
+<h2 id="what-cinetic-v3-is">What Cinetic v3 is</h2>
+<p>Source: <a href="https://github.com/Leonxlnx/cinetic">github.com/Leonxlnx/cinetic</a> · <strong>MIT licence</strong> · v3.0.0 (16 Dec 2026)</p>
+<p>A motion design skill for coding agents. Give your agent a brief for a launch, a feature demo, a product update or an explainer. <strong>Cinetic Studio</strong> helps it write the script, animate the artwork, cut to music and check the export. <strong>You get the film and the code to change it.</strong></p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>Two skills</strong></td>
+<td><code>cinetic-studio</code> (v3, new films, works with any renderer) and <code>cinetic</code> (the Cinetic 2 Remotion kit, for existing projects)</td>
+</tr>
+<tr>
+<td><strong>Default output</strong></td>
+<td>1920×1080 at 60 fps, with music and sound design</td>
+</tr>
+<tr>
+<td><strong>Default lengths</strong></td>
+<td>16–22 s for one feature, 20–28 s for an update, 22–32 s for a launch, 25–38 s for a visual explainer</td>
+</tr>
+<tr>
+<td><strong>Needs</strong></td>
+<td>Python 3.10+ and FFmpeg (libx264, ffprobe) for the local tools</td>
+</tr>
+<tr>
+<td><strong>Best models</strong></td>
+<td>Astra 6.3, Opus 5.5, Fable 5.2 (per the launch film)</td>
+</tr>
+</tbody>
+</table>
+<h3 id="install-verbatim-from-the-readme">Install (verbatim from the README)</h3>
+<p>Pick <strong>one</strong> method.</p>
+<p><strong>Standalone skill:</strong></p>
+<pre><code class="language-sh">npx skills add Leonxlnx/cinetic --skill cinetic-studio
+</code></pre>
+<p>Or copy <a href="https://github.com/Leonxlnx/cinetic/tree/main/skills/cinetic-studio"><code>skills/cinetic-studio</code></a> into your agent's skills folder. The <a href="https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0">v3 release</a> has the same folder as a ZIP and a <code>.skill</code> file.</p>
+<p><strong>Claude Code plugin</strong> (run one at a time inside Claude Code):</p>
+<pre><code class="language-text">/plugin marketplace add Leonxlnx/cinetic
+/plugin install cinetic@cinetic
+</code></pre>
+<p><strong>Codex CLI plugin:</strong></p>
+<pre><code class="language-sh">codex plugin marketplace add Leonxlnx/cinetic
+codex plugin add cinetic@cinetic
+</code></pre>
+<p><strong>Local rendering tools</strong> (in the film project's Python environment):</p>
+<pre><code class="language-sh">python -m pip install numpy scipy skia-python uharfbuzz opencv-python-headless
+</code></pre>
+<h3 id="example-briefs-verbatim">Example briefs (verbatim)</h3>
+<blockquote>
+<p>Use $cinetic-studio to make a 20-second feature film for our translator. Show how the same invitation changes when you write to a friend instead of a new client. Deliver the movie with music, sound effects, credits and editable source.</p>
+<p>Use $cinetic-studio to explain why we don't see a solar eclipse every month. Show me what the Moon's shadow does. Make the answer clear without sound.</p>
+<p>Use $cinetic-studio to make a launch film for our page editor. Use the river in our brochure to show how the new text wrap works.</p>
+</blockquote>
+<p>Studio can start with no reference. If you have one, tell the agent which moment to study; it compares timing and movement in local files while building original artwork.</p>
+<h3 id="the-one-word-changes-the-ink-edit-0046">The "one word changes the ink" edit (00:46)</h3>
+<p>In the <a href="https://github.com/Leonxlnx/cinetic/tree/main/examples/jump">Jump example</a>, change <code>ink = "Cobalt"</code> to <code>ink = "Coral"</code>, render one frame to check the palette, then watch the word jump and scatter ink across the page.</p>
+<table>
+<thead>
+<tr>
+<th style="text-align: center;">Cobalt</th>
+<th style="text-align: center;">Coral</th>
+<th style="text-align: center;">Lagoon</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td style="text-align: center;"><img src="media/e01-jump-cobalt.webp" width="240"></td>
+<td style="text-align: center;"><img src="media/e01-jump-coral.webp" width="240"></td>
+<td style="text-align: center;"><img src="media/e01-jump-lagoon.webp" width="240"></td>
+</tr>
+</tbody>
+</table>
+<p>Also in the repo: the <a href="https://github.com/Leonxlnx/cinetic/tree/main/examples/launch">launch edit map</a> (rehearse the copy, step through a handoff, hear where the drawing hits the paper) and a <a href="https://github.com/Leonxlnx/cinetic/tree/main/examples/loop">four-second loop</a>.</p>
+<h3 id="inside-v3">Inside v3</h3>
+<table>
+<thead>
+<tr>
+<th>Creative decision</th>
+<th>What Studio gives the agent</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>What should move first?</td>
+<td>Launch direction and a timed script rehearsal</td>
+</tr>
+<tr>
+<td>What stays in place through a cut?</td>
+<td>Lettering and motion with measured baselines, outlines and spacing</td>
+</tr>
+<tr>
+<td>How can one shot become another?</td>
+<td><strong>Eight compositing effects:</strong> resolution cut, advancing matte, open a seam, moving bands, ink transfer, focus, passing images, light on contact</td>
+</tr>
+<tr>
+<td>Which score works with the picture?</td>
+<td>A local listening room to match levels, switch tracks and check effects alone</td>
+</tr>
+<tr>
+<td>Where does the edit slow down?</td>
+<td>Pace review (<code>tempo.py</code>), side-by-side playback and export checks</td>
+</tr>
+</tbody>
+</table>
+<p><strong>Preview the effects</strong> from a checkout (writes to <code>out/</code>):</p>
+<pre><code class="language-sh">python skills/cinetic-studio/scripts/fx_preview.py --sheet out/FX.png --movie out/FX.mp4
+python skills/cinetic-studio/scripts/tempo.py out/FX.mp4 --out out/pace.json --tail 1
+</code></pre>
+<h3 id="how-studio-directs-a-film-from-skillmd">How Studio directs a film (from <code>SKILL.md</code>)</h3>
+<ul>
+<li><strong>Open the effects toolbox before storyboarding.</strong> Start in action: the first two seconds need a visible change specific to the subject.</li>
+<li><strong>Pick the treatment by brief:</strong> launch or ad, update or feature, visual article, walkthrough, fictional product, storyboard review, or edit review. Each has its own guide.</li>
+<li><strong>Earn the running time.</strong> Cut from the content and the music; never stretch a demo or speed up a finished film.</li>
+<li><strong>No reference?</strong> Sketch three very different first two seconds (open on the outcome, an interrupted action, or an input detail that becomes the whole frame) and pick the most specific one.</li>
+<li><strong>One visual rule,</strong> developed in different ways, with at least one memorable motion either side of the midpoint.</li>
+<li><strong>Score before locking picture.</strong> Audition several licensed tracks, compare the best two at matched loudness, then recut around the winning phrase.</li>
+<li><strong>Master for web</strong> near −15 to −14 LUFS and below −1 dBTP; leave a clean 1–1.5 s still ending.</li>
+<li><strong>Review from the exported file,</strong> muted at phone width first, then with sound.</li>
+</ul>
+<h3 id="version-history-in-brief">Version history in brief</h3>
+<ul>
+<li><strong>v2.0.0 (29 Nov 2026):</strong> a rework built on "direction, not effects": a Remotion kit, a library of 192 motion pieces in nine categories, and <code>frames.mjs</code> checks that fail a film with too many still frames.</li>
+<li><strong>v3.0.0 (16 Dec 2026):</strong> one portable Studio folder that works with any renderer, eight compositing tools, type in motion, sound and picture together, and export review.</li>
+</ul>
+<h3 id="licence-and-credits">Licence and credits</h3>
+<p>Code is MIT. The film uses CC-licensed music (Grumplefunk, <em>All Out</em>) and recordings, NASA and USGS imagery, and a narration made locally with Kokoro-82M stock voices. The full credits are saved in <a href="../sources/cinetic-v3-launch.credits.md"><code>sources/cinetic-v3-launch.credits.md</code></a>. Images, recordings, fonts and product marks keep their own terms.</p>
+<h2 id="links">Links</h2>
+<table>
+<thead>
+<tr>
+<th></th>
+<th></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Repo</td>
+<td><a href="https://github.com/Leonxlnx/cinetic">https://github.com/Leonxlnx/cinetic</a></td>
+</tr>
+<tr>
+<td>v3 release</td>
+<td><a href="https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0">https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0</a></td>
+</tr>
+<tr>
+<td>Studio skill</td>
+<td><a href="https://github.com/Leonxlnx/cinetic/blob/main/skills/cinetic-studio/SKILL.md">https://github.com/Leonxlnx/cinetic/blob/main/skills/cinetic-studio/SKILL.md</a></td>
+</tr>
+<tr>
+<td>Field guide</td>
+<td><a href="https://github.com/Leonxlnx/cinetic/blob/main/docs/studio.md">https://github.com/Leonxlnx/cinetic/blob/main/docs/studio.md</a></td>
+</tr>
+<tr>
+<td>Changelog</td>
+<td><a href="https://github.com/Leonxlnx/cinetic/blob/main/CHANGELOG.md">https://github.com/Leonxlnx/cinetic/blob/main/CHANGELOG.md</a></td>
+</tr>
+<tr>
+<td>Creator on X</td>
+<td><a href="https://x.com/LexnLin">https://x.com/LexnLin</a></td>
+</tr>
+</tbody>
+</table></article><aside class="toc"><b>On this page</b><a href="#the-launch-film">The launch film</a><a href="#full-post-text-verbatim">Full post text (verbatim)</a><a href="#full-film-transcript-from-the-official-captions">Full film transcript (from the official captions)</a><a href="#replies">Replies</a><a href="#what-cinetic-v3-is">What Cinetic v3 is</a><a href="#install-verbatim-from-the-readme" style="padding-left:12px">Install (verbatim from the README)</a><a href="#example-briefs-verbatim" style="padding-left:12px">Example briefs (verbatim)</a><a href="#the-one-word-changes-the-ink-edit-0046" style="padding-left:12px">The "one word changes the ink" edit (00:46)</a><a href="#inside-v3" style="padding-left:12px">Inside v3</a><a href="#how-studio-directs-a-film-from-skillmd" style="padding-left:12px">How Studio directs a film (from SKILL.md)</a><a href="#version-history-in-brief" style="padding-left:12px">Version history in brief</a><a href="#licence-and-credits" style="padding-left:12px">Licence and credits</a><a href="#links">Links</a></aside></div>
+<div class="foot">All archived content © its original authors. Captured for personal reference; follow the source links for the originals.</div>
+<script>
+document.querySelectorAll('pre').forEach(pre=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=()=>{navigator.clipboard.writeText(pre.innerText.replace(/^Copy\n?/,'')).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1400)})};pre.prepend(b)});
+</script></body></html>

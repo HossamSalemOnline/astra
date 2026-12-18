@@ -1,0 +1,43 @@
+{
+  "cdn_base": "https://raw.githack.com/HossamSalemOnline/astra/main/",
+  "files": [
+    {
+      "path": "docs/media/e01-cinetic-v3-launch.mp4",
+      "original": "https://video.twimg.com/amplify_video/2133242544754434049/vid/avc1/1280x720/uJzYPmDbiqDZ8Aq-.mp4?tag=29",
+      "kind": "video",
+      "entry": "e01",
+      "title": "Cinetic v3 launch film",
+      "poster": "docs/media/e01-cinetic-v3-launch-poster.jpg"
+    },
+    {
+      "path": "docs/media/e01-cinetic-v3-launch-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2133242544754434049/img/BakorF8s0NUmbweg.jpg",
+      "kind": "poster",
+      "entry": "e01"
+    },
+    {
+      "path": "docs/media/e01-cinetic-v3-launch.gif",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/cinetic/media/cinetic-v3-launch.gif",
+      "kind": "image",
+      "entry": "e01"
+    },
+    {
+      "path": "docs/media/e01-jump-cobalt.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/examples/jump/cobalt.webp",
+      "kind": "image",
+      "entry": "e01"
+    },
+    {
+      "path": "docs/media/e01-jump-coral.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/examples/jump/coral.webp",
+      "kind": "image",
+      "entry": "e01"
+    },
+    {
+      "path": "docs/media/e01-jump-lagoon.webp",
+      "original": "https://raw.githubusercontent.com/Leonxlnx/cinetic/main/examples/jump/lagoon.webp",
+      "kind": "image",
+      "entry": "e01"
+    }
+  ]
+}

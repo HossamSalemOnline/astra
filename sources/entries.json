@@ -1,0 +1,29 @@
+{
+  "hub": {
+    "title": "Astra",
+    "tagline": "Everything worth keeping about Astra and the creative AI tools built around it: posts, videos, skills and repos, captured whole, with media stored in the repo. The site rebuilds itself on every push.",
+    "owner": "HossamSalemOnline",
+    "repo": "astra"
+  },
+  "entries": [
+    {
+      "id": "e01",
+      "file": "content/e01-cinetic-v3-motion-design-skill.md",
+      "title": "Cinetic v3: a motion design skill for Codex and Claude Code",
+      "kind": "Post",
+      "author": "Leon Lin",
+      "handle": "LexnLin",
+      "date": "2026-12-16",
+      "source": "https://x.com/LexnLin/status/2133244776971698626",
+      "cover": "docs/media/e01-cinetic-v3-launch-poster.jpg",
+      "summary": "Give your agent a brief, get a finished film plus the code to change it. Works best with Astra 6.3, Opus 5.5 or Fable 5.2. Launch film with full transcript, install commands, example briefs and what's inside v3.",
+      "tags": [
+        "Motion design",
+        "Skill",
+        "Claude Code",
+        "Codex",
+        "Astra 6.3"
+      ]
+    }
+  ]
+}
