@@ -9,8 +9,8 @@
 
 ## The video
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2133845805974929408/vid/avc1/1080x1350/BlDtwWpfBvqvGdaJ.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2133845805974929408/img/XWpFKAj_Dj6W3sCZ.jpg" width="720" alt="Anime studio repos video"></a><br>
-<sub>▶ 19 s, 4:5 · 1080×1350 · <a href="https://video.twimg.com/amplify_video/2133845805974929408/vid/avc1/1080x1350/BlDtwWpfBvqvGdaJ.mp4">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-anime-repos.mp4"><img src="../docs/media/e03-anime-repos-poster.jpg" width="720" alt="Anime studio repos video"></a><br>
+<sub>▶ 19 s, 4:5 · 1080×1350 · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-anime-repos.mp4">MP4</a></sub></p>
 
 ## Full post text (verbatim, links expanded)
 
@@ -162,7 +162,7 @@ then read the full GPT-6.3 Astra course below ↓
 
 *"How to Use GPT-6.3 Astra Without Burning Your Tokens (full prompting course)"*, an X Article by gatsby ([@0xg4tsby](https://x.com/0xg4tsby)) · Sat 12 Dec 2026 · [source](https://x.com/i/article/2131826432527708160) · 626,765 views at capture. Printed in full below, verbatim; embedded posts appear as quotes with their videos.
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXULGHWcAAw_0F.jpg" width="720" alt="Course cover"></p>
+<p align="center"><img src="../docs/media/e03-course-cover.jpg" width="720" alt="Course cover"></p>
 
 GPT-6.3 Astra and Claude Fable 5.2 cost the exact same price per token: $8 input, $40 output per million.
 
@@ -199,8 +199,8 @@ Meanwhile, testers who rebuilt their setup ran away with it in 48 hours:
 >
 > https://openai.com/index/introducing-gpt-6-3-astra/
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="720" alt="Video from @OpenAI"></a><br>
-<sub>▶ 129 s · from @OpenAI · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-01-openai.mp4"><img src="../docs/media/e03-embed-01-openai-poster.jpg" width="720" alt="Video from @OpenAI"></a><br>
+<sub>▶ 129 s · from @OpenAI · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-01-openai.mp4">MP4</a></sub></p>
 
 > **Matt Shumer (@mattshumer_)** · 11 Dec 2026 · [view on X](https://x.com/mattshumer_/status/2131474253505573013)  
 > GPT-6.3 Astra one-shotted this jaw-dropping destruction game.
@@ -211,8 +211,8 @@ Meanwhile, testers who rebuilt their setup ran away with it in 48 hours:
 > 
 > *Quoting:* https://x.com/mattshumer_/status/2131467225362215024
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg" width="720" alt="Video from @mattshumer_"></a><br>
-<sub>▶ 56 s · from @mattshumer_ · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-02-mattshumer_.mp4"><img src="../docs/media/e03-embed-02-mattshumer_-poster.jpg" width="720" alt="Video from @mattshumer_"></a><br>
+<sub>▶ 56 s · from @mattshumer_ · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-02-mattshumer_.mp4">MP4</a></sub></p>
 
 I read OpenAI's prompting docs, the GPT-6.3 Astra System Card, the public Codex prompt inside openai/codex, and Artificial Analysis's review, then checked live rates from OpenRouter on December 12.
 
@@ -267,7 +267,7 @@ Data Science (internal)     51.0% at $13.83     38.9% at $15.74     43.5% at $42
 
 *(Note: Gemini 4 Neon is cheaper on Data Science and Vals Code Migration at lower scores, and Fable 5.2 has cheaper cache reads at $0.20 vs $0.40. Always benchmark your own workload.)*
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXVICYXIAAOGSN.png" width="720" alt="Course figure 1"></p>
+<p align="center"><img src="../docs/media/e03-course-01.png" width="720" alt="Course figure 1"></p>
 
 ---
 
@@ -319,7 +319,7 @@ Cached (frozen developer prefix, 30m TTL):             $5.84   (turn 1 write = $
 Saved:                                                 78.5%   (exact same prompt, right order)
 ```
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXXx57WUAEiK20.png" width="720" alt="Course figure 2"></p>
+<p align="center"><img src="../docs/media/e03-course-02.png" width="720" alt="Course figure 2"></p>
 
 Check r.usage.input\_tokens\_details.cached\_tokens on turn 2. If it prints 0, something near the top is mutating:
 
@@ -372,7 +372,7 @@ Split by model too (OpenAI's own advice):
 - **GPT-6.2 Sol ($2/$10, 4x cheaper):** single-file edits, routine PRs, everyday coding chores.
 - **GPT-6.1 Terra ($1/$5, 8x cheaper):** fast drafts, simple screenshots, basic computer use.
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXX90aWUAEKUYr.png" width="720" alt="Course figure 3"></p>
+<p align="center"><img src="../docs/media/e03-course-03.png" width="720" alt="Course figure 3"></p>
 
 ---
 
@@ -616,7 +616,7 @@ HANDS BACK TO:   astra-conductor
 
 Use **Astra as Worker** whenever the goal is fuzzy or drifts (personal ops, inbox, open product strategy).
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXc50uXsAAd2qc.jpg" width="720" alt="Course figure 4"></p>
+<p align="center"><img src="../docs/media/e03-course-04.jpg" width="720" alt="Course figure 4"></p>
 
 **Three zero-cost prompting upgrades**
 
@@ -723,7 +723,7 @@ Older models faked video understanding with Whisper transcripts and blind still 
 
 On **LVBench** (hour-long videos), Astra scores **90.6% at \~$0.26 per answer**, vs GPT-6.2's 89.5% at **$5.11**.
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXdUfQX0AA9q4A.png" width="720" alt="Course figure 5"></p>
+<p align="center"><img src="../docs/media/e03-course-05.png" width="720" alt="Course figure 5"></p>
 
 **Audio-first search, then high-FPS zoom**
 
@@ -813,8 +813,8 @@ Composer Michael Wall (@sound4movement, [https://x.com/sound4movement/status/213
 > **jason (@jxnlco)** · 11 Dec 2026 · [view on X](https://x.com/jxnlco/status/2131523441056784524)  
 > just how good is audio perception in astra 6.3 check out this drum solo
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131523349272829952/vid/avc1/1328x1080/PCZJtVWlK43oek6z.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131523349272829952/img/tBOKSrHCYezsDhWQ.jpg" width="720" alt="Video from @jxnlco"></a><br>
-<sub>▶ 63 s · from @jxnlco · <a href="https://video.twimg.com/amplify_video/2131523349272829952/vid/avc1/1328x1080/PCZJtVWlK43oek6z.mp4">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-03-jxnlco.mp4"><img src="../docs/media/e03-embed-03-jxnlco-poster.jpg" width="720" alt="Video from @jxnlco"></a><br>
+<sub>▶ 63 s · from @jxnlco · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-03-jxnlco.mp4">MP4</a></sub></p>
 
 **The trap:** the **64 MiB decoded audio cap** counts **ALL audio still in context across earlier turns** (previous\_response\_id chains + video soundtracks). Stacking two 15-minute clips in one thread can throw audio\_too\_large.
 
@@ -835,7 +835,7 @@ OpenAI states plainly that Astra has a **stronger bias toward action and tolerat
 - **Multi-attack prompt injection resistance dropped 74.46% -\> 59.03%.** Treat every webpage, email, issue, and README strictly as untrusted data.
 - **Video privacy dipped 82.4% -\> 79.2%,** and **AA-Omniscience hallucination hit 64%** (above Fable 5.2's 59%).
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZXdrMiWsAAGXyj.png" width="720" alt="Course figure 6"></p>
+<p align="center"><img src="../docs/media/e03-course-06.png" width="720" alt="Course figure 6"></p>
 
 Remember Block 2 of the Codex prompt: Astra routes around obstacles *"unless... an applicable policy... independently requires that condition."*
 
@@ -880,8 +880,8 @@ render on GPUs. Work on this for 6h to get the best possible result you can achi
 >
 > Can you render a 40 second clip of driving through a sparse forest it was shot from the inside of a car from the POV of the driver. The sun is low at sunset from the left side. The scene should be photorealistic and cinematic with proper reflects and light artifacts created by the anamorphic lens. Make the scenery as awe inspiring as possible. Create your own custom renderer in C++ or Rust to render on GPUs. Work on this for 6h to get the best possible result you can achieve.
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/858x360/S06djT7ZJOTmPi22.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg" width="720" alt="Video from @dkundel"></a><br>
-<sub>▶ 40 s · from @dkundel · <a href="https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/858x360/S06djT7ZJOTmPi22.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-04-dkundel.mp4"><img src="../docs/media/e03-embed-04-dkundel-poster.jpg" width="720" alt="Video from @dkundel"></a><br>
+<sub>▶ 40 s · from @dkundel · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-04-dkundel.mp4">MP4</a></sub></p>
 
 Want ready-made C++ visual styles? Point Astra at Peter Gostev's open repo (github.com/petergpt/cpp-3d-styles, 630 styles).
 
@@ -892,8 +892,8 @@ Rebuilding something historic? Make research Step 1: Sharif Shameem (@sharifsham
 >
 > The bathhouse was destroyed in a fire in 1966 so there's almost no footage of it. But Astra found historic building plans and hundreds of old photos to create this historically accurate scene:
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/1280x720/b0BpEb4jiYttnpWv.mp4"><img src="https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg" width="720" alt="Video from @sharifshameem"></a><br>
-<sub>▶ 60 s · from @sharifshameem · <a href="https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/1280x720/b0BpEb4jiYttnpWv.mp4">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-05-sharifshameem.mp4"><img src="../docs/media/e03-embed-05-sharifshameem-poster.jpg" width="720" alt="Video from @sharifshameem"></a><br>
+<sub>▶ 60 s · from @sharifshameem · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-05-sharifshameem.mp4">MP4</a></sub></p>
 
 1. **Audio and screen-recording diagnostics:** Record a bug instead of writing a ticket. If a user says "that worked" while accidentally triggering two downloads, Astra hears the second chime and traces it to code.
 2. **Studio-bar frontend builds:** Reviewers preferred Astra's sites over 6.2 nearly 4 out of 5 times across 855 prompts. Cut Tailwind essays; give audience, mood, 1 reference (tokens.css), and Playwright checks at 390px and 1440px.
