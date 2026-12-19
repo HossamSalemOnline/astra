@@ -76,6 +76,132 @@
       "original": "https://raw.githubusercontent.com/Leonxlnx/taste-skill/main/examples/v2.6/launch/haus-august.webp",
       "kind": "image",
       "entry": "e02"
+    },
+    {
+      "path": "docs/media/e03-anime-repos.mp4",
+      "original": "https://video.twimg.com/amplify_video/2133845805974929408/vid/avc1/1080x1350/BlDtwWpfBvqvGdaJ.mp4",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Anime studio repos video",
+      "poster": "docs/media/e03-anime-repos-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-anime-repos-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2133845805974929408/img/XWpFKAj_Dj6W3sCZ.jpg",
+      "kind": "poster",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-cover.jpg",
+      "original": "https://pbs.twimg.com/media/HZXULGHWcAAw_0F.jpg",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-embed-01-openai.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Video from @OpenAI",
+      "poster": "docs/media/e03-embed-01-openai-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-embed-01-openai-poster.jpg",
+      "original": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "kind": "poster",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-embed-02-mattshumer_.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Video from @mattshumer_",
+      "poster": "docs/media/e03-embed-02-mattshumer_-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-embed-02-mattshumer_-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+      "kind": "poster",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-01.png",
+      "original": "https://pbs.twimg.com/media/HZXVICYXIAAOGSN.png",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-02.png",
+      "original": "https://pbs.twimg.com/media/HZXXx57WUAEiK20.png",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-03.png",
+      "original": "https://pbs.twimg.com/media/HZXX90aWUAEKUYr.png",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-04.jpg",
+      "original": "https://pbs.twimg.com/media/HZXc50uXsAAd2qc.jpg",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-05.png",
+      "original": "https://pbs.twimg.com/media/HZXdUfQX0AA9q4A.png",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-embed-03-jxnlco.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131523349272829952/vid/avc1/1328x1080/PCZJtVWlK43oek6z.mp4",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Video from @jxnlco",
+      "poster": "docs/media/e03-embed-03-jxnlco-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-embed-03-jxnlco-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131523349272829952/img/tBOKSrHCYezsDhWQ.jpg",
+      "kind": "poster",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-course-06.png",
+      "original": "https://pbs.twimg.com/media/HZXdrMiWsAAGXyj.png",
+      "kind": "image",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-embed-04-dkundel.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131537682861879296/vid/avc1/858x360/S06djT7ZJOTmPi22.mp4?tag=29",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Video from @dkundel",
+      "poster": "docs/media/e03-embed-04-dkundel-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-embed-04-dkundel-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131537682861879296/img/BXnfhK8tswbDWYcF.jpg",
+      "kind": "poster",
+      "entry": "e03"
+    },
+    {
+      "path": "docs/media/e03-embed-05-sharifshameem.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131468268355637248/vid/avc1/1280x720/b0BpEb4jiYttnpWv.mp4",
+      "kind": "video",
+      "entry": "e03",
+      "title": "Video from @sharifshameem",
+      "poster": "docs/media/e03-embed-05-sharifshameem-poster.jpg"
+    },
+    {
+      "path": "docs/media/e03-embed-05-sharifshameem-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
+      "kind": "poster",
+      "entry": "e03"
     }
   ]
 }

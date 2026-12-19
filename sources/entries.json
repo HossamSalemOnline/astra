@@ -43,6 +43,26 @@
         "Claude Code",
         "Codex"
       ]
+    },
+    {
+      "id": "e03",
+      "file": "content/e03-anime-studio-repos-astra.md",
+      "title": "20 GitHub repos that turn GPT-6.3 Astra into an anime studio",
+      "kind": "Post",
+      "author": "Elessar",
+      "handle": "elessarxi",
+      "date": "2026-12-18",
+      "source": "https://x.com/elessarxi/status/2133847046826168372",
+      "cover": "docs/media/e03-anime-repos-poster.jpg",
+      "summary": "20 repos to feed Codex for 2D animation, AI anime motion, code motion and upscaling, with a table of every repo. Includes the full GPT-6.3 Astra token-saving prompting course it points to, with all images and embedded demo videos.",
+      "tags": [
+        "Anime",
+        "2D animation",
+        "Repo list",
+        "Codex",
+        "Astra 6.3",
+        "Prompting course"
+      ]
     }
   ]
 }
