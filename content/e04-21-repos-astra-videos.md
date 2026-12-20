@@ -9,8 +9,8 @@
 
 ## The video
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2134326635570593792/vid/avc1/1440x1800/q2eBmuqUeqOxZ2jH.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2134326635570593792/img/hUWCaomOeF32XHVf.jpg" width="720" alt="21 repos video"></a><br>
-<sub>▶ 35 s, 4:5 · 1440×1800 · <a href="https://video.twimg.com/amplify_video/2134326635570593792/vid/avc1/1440x1800/q2eBmuqUeqOxZ2jH.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-21-repos.mp4"><img src="../docs/media/e04-21-repos-poster.jpg" width="720" alt="21 repos video"></a><br>
+<sub>▶ 35 s, 4:5 · 1440×1800 · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-21-repos.mp4">MP4</a></sub></p>
 
 ## Full post text (verbatim, links expanded)
 
@@ -130,7 +130,7 @@ Save all 21, run the guide below through GPT-6.3 Astra and your next video beats
 
 *"GPT-6.3 Astra Builds Worlds Now: Games, 3D and Films (Full Course)"*, an X Article by wood ([@woodxbt](https://x.com/woodxbt)) · Mon 14 Dec 2026 · [source](https://x.com/i/article/2132470891820744704) · 510,689 views at capture. Printed in full below, word for word; embedded posts appear as quotes with their videos.
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgPFFYXoAEV9Ry.jpg" width="720" alt="Course cover"></p>
+<p align="center"><img src="../docs/media/e04-course-cover.jpg" width="720" alt="Course cover"></p>
 
 OpenAI shipped GPT-6.3 Astra on Dec 11. The posts that took over that week were not benchmark charts. They were worlds.
 
@@ -147,8 +147,8 @@ A cinematic short made in 12 hours with Unreal, fal and Blender: 11.6M views. A 
 >
 > https://openai.com/index/introducing-gpt-6-3-astra/
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4"><img src="https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg" width="720" alt="Video from @OpenAI"></a><br>
-<sub>▶ 129 s · from @OpenAI · <a href="https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-01-openai.mp4"><img src="../docs/media/e03-embed-01-openai-poster.jpg" width="720" alt="Video from @OpenAI"></a><br>
+<sub>▶ 129 s · from @OpenAI · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-01-openai.mp4">MP4</a></sub></p>
 
 > **Shikhar (@xikhar)** · 12 Dec 2026 · [view on X](https://x.com/xikhar/status/2131710174582960467)  
 > GPT 6.3 Astra. 12 hours of work.
@@ -159,8 +159,8 @@ A cinematic short made in 12 hours with Unreal, fal and Blender: 11.6M views. A 
 >
 > Early preview:
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1280x720/c-f-bb_xi-Gcy9oB.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg" width="720" alt="Video from @xikhar"></a><br>
-<sub>▶ 84 s · from @xikhar · <a href="https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1280x720/c-f-bb_xi-Gcy9oB.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-embed-02-xikhar.mp4"><img src="../docs/media/e04-embed-02-xikhar-poster.jpg" width="720" alt="Video from @xikhar"></a><br>
+<sub>▶ 84 s · from @xikhar · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-embed-02-xikhar.mp4">MP4</a></sub></p>
 
 This is the full course for building worlds with Astra: games, 3D scenes, buildings and films. The setup, the brief that works, the loop that makes it check its own work, the overnight run, the real costs, and the prompts. It draws on what the people at the top of launch week actually did, and on what the OpenAI team who made the launch film shared about their process.
 
@@ -177,7 +177,7 @@ This is the full course for building worlds with Astra: games, 3D scenes, buildi
 9. **Watch the 272K line.** One token over and the whole request costs about twice as much.
 10. **Ten copy-paste prompts** are at the end.
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgQ4ZvWkAAipyu.jpg" width="720" alt="Course figure 1"></p>
+<p align="center"><img src="../docs/media/e04-course-01.jpg" width="720" alt="Course figure 1"></p>
 
 ---
 
@@ -199,7 +199,7 @@ Two more facts for heavy users. Usage on Plus, Pro and Business is 3x what 6.2 a
 
 ### Setup in 10 minutes
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgRNT7XcAEMP1G.jpg" width="720" alt="Course figure 2"></p>
+<p align="center"><img src="../docs/media/e04-course-02.jpg" width="720" alt="Course figure 2"></p>
 
 Codex is where world building happens: it has the shell, Blender, the browser and the time. Update it first. Version 0.177.3 made Astra the default model.
 
@@ -257,7 +257,7 @@ codex plugin add taste-skill@taste-skill
 
 #### Which effort for which job
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgRwWZWwAA0Cca.jpg" width="720" alt="Course figure 3"></p>
+<p align="center"><img src="../docs/media/e04-course-03.jpg" width="720" alt="Course figure 3"></p>
 
 - **Medium is the default for builds.** It ties 6.2 on max, faster and cheaper.
 - **High** for shaders, physics and bugs that survived two attempts.
@@ -318,7 +318,7 @@ The last three lines follow the working style OpenAI wrote into the Codex system
 
 ### The five-line world brief
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgSDZSXUAA7fY2.jpg" width="720" alt="Course figure 4"></p>
+<p align="center"><img src="../docs/media/e04-course-04.jpg" width="720" alt="Course figure 4"></p>
 
 Most bad Astra worlds come from prompts that list tools: "use three.js, add bloom, use a PBR material". Astra already knows the tools. What it cannot guess is what you want it to feel like.
 
@@ -349,7 +349,7 @@ Three rules make the brief work:
 
 ### Games: the loop that ships
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgSNx3XgAATQpJ.jpg" width="720" alt="Course figure 5"></p>
+<p align="center"><img src="../docs/media/e04-course-05.jpg" width="720" alt="Course figure 5"></p>
 
 Matt Shumer's destruction game went out after one prompt, and it plays on a phone.
 
@@ -360,8 +360,8 @@ Matt Shumer's destruction game went out after one prompt, and it plays on a phon
 >
 > You have to try it: https://www.spawn.co/@mattshumer/aftershock
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg" width="720" alt="Video from @mattshumer_"></a><br>
-<sub>▶ 56 s · from @mattshumer_ · <a href="https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-02-mattshumer_.mp4"><img src="../docs/media/e03-embed-02-mattshumer_-poster.jpg" width="720" alt="Video from @mattshumer_"></a><br>
+<sub>▶ 56 s · from @mattshumer_ · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e03-embed-02-mattshumer_.mp4">MP4</a></sub></p>
 
 Jake's Spider-Verse style swinging game took longer: a 2.5D open world in a painted city at sunset.
 
@@ -374,8 +374,8 @@ Jake's Spider-Verse style swinging game took longer: a 2.5D open world in a pain
 >
 > And it's awesome
 
-<p align="center"><a href="https://video.twimg.com/amplify_video/2131869786107748352/vid/avc1/1280x720/dpoPxcD1oezsca3R.mp4?tag=29"><img src="https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg" width="720" alt="Video from @earthtojake"></a><br>
-<sub>▶ 30 s · from @earthtojake · <a href="https://video.twimg.com/amplify_video/2131869786107748352/vid/avc1/1280x720/dpoPxcD1oezsca3R.mp4?tag=29">MP4</a></sub></p>
+<p align="center"><a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-embed-04-earthtojake.mp4"><img src="../docs/media/e04-embed-04-earthtojake-poster.jpg" width="720" alt="Video from @earthtojake"></a><br>
+<sub>▶ 30 s · from @earthtojake · <a href="https://raw.githack.com/HossamSalemOnline/astra/main/docs/media/e04-embed-04-earthtojake.mp4">MP4</a></sub></p>
 
 Both follow the same loop: **brief, build, play, watch, fix, ship.** The new part is "play" and "watch". Astra drives the game with Playwright, records it, then watches the recording like a tester would.
 
@@ -413,7 +413,7 @@ Two more Strada tricks. npm run portable packs the whole game, music included, i
 
 ### Buildings and 3D worlds
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgTUJ1WoAAMFpB.jpg" width="720" alt="Course figure 6"></p>
+<p align="center"><img src="../docs/media/e04-course-06.jpg" width="720" alt="Course figure 6"></p>
 
 The best 3D posts of launch week started with research, not modeling. Sharif Shameem asked for the Sutro Baths, a bathhouse that burned down in 1966 and left almost no footage. Astra found the historic building plans and hundreds of old photos, then built the scene in Blender.
 
@@ -451,7 +451,7 @@ Then export a glTF under 20 MB and load it in a three.js page I can walk through
 
 ### Films from code: set up the world
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgUqIPXcAAlMKS.jpg" width="720" alt="Course figure 7"></p>
+<p align="center"><img src="../docs/media/e04-course-07.jpg" width="720" alt="Course figure 7"></p>
 
 You do not need a game engine or stock footage for a cinematic short. Astra can write the whole thing as an offline renderer: Python, OpenGL and GLSL, a few small libraries (numpy, scipy, pillow, av), every mesh, texture, light, HUD and note of music generated by code. The trick is not the shaders. It is how you set the world up so a long run can fix one shot without breaking the rest.
 
@@ -546,7 +546,7 @@ If you want a style to start from, Peter Gostev's library has 630 six-second C++
 
 ### Make it watch its own work
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgiSUpWMAAoB9k.jpg" width="720" alt="Course figure 8"></p>
+<p align="center"><img src="../docs/media/e04-course-08.jpg" width="720" alt="Course figure 8"></p>
 
 Every frame can look great and the whole thing can still feel wrong. The fix is to make Astra watch the result with sound, the way a viewer would, and only then call it done.
 
@@ -604,7 +604,7 @@ One honest caveat from OpenAI's own release notes: video and audio analysis "can
 
 ### The overnight run
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgilVlWAAAa0yO.jpg" width="720" alt="Course figure 9"></p>
+<p align="center"><img src="../docs/media/e04-course-09.jpg" width="720" alt="Course figure 9"></p>
 
 Persistent mode is built for the run you start before bed. How it behaves:
 
@@ -665,7 +665,7 @@ response = client.responses.create(
 
 ### What a world costs
 
-<p align="center"><img src="https://pbs.twimg.com/media/HZgjRhMWQAAPkpa.jpg" width="720" alt="Course figure 10"></p>
+<p align="center"><img src="../docs/media/e04-course-10.jpg" width="720" alt="Course figure 10"></p>
 
 API prices for gpt-6.3-astra, per 1M tokens: $8 input, $0.40 cached input, $40 output. Batch is half price. Same as 6.2.
 
