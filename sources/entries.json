@@ -63,6 +63,48 @@
         "Astra 6.3",
         "Prompting course"
       ]
+    },
+    {
+      "id": "e04",
+      "file": "content/e04-21-repos-astra-videos.md",
+      "title": "21 GitHub repos that make GPT-6.3 Astra videos look better than real ones",
+      "kind": "Post",
+      "author": "Carrera",
+      "handle": "0xCarrera",
+      "date": "2026-12-19",
+      "source": "https://x.com/0xCarrera/status/2134327983762440643",
+      "cover": "docs/media/e04-21-repos-poster.jpg",
+      "summary": "21 repos for video, 3D and motion with Codex (HyperFrames, Remotion, ComfyUI, Blender MCP, Three.js, Manim and more), plus the full 'Astra builds worlds: games, 3D and films' course, every prompt included.",
+      "tags": [
+        "Video",
+        "3D",
+        "Motion",
+        "Repo list",
+        "Codex",
+        "Astra 6.3",
+        "Prompting course"
+      ]
+    },
+    {
+      "id": "e05",
+      "file": "content/e05-hyperframes-open-source.md",
+      "title": "HyperFrames is open source: HeyGen's AI video editor and HTML-to-video framework",
+      "kind": "Repo",
+      "author": "HeyGen",
+      "handle": "HyperFrames_",
+      "author_url": "https://github.com/heygen-com/hyperframes",
+      "date": "2026-12-20",
+      "source": "https://github.com/heygen-com/hyperframes",
+      "cover": "docs/media/e05-hyperframes-studio-intro-poster.webp",
+      "summary": "Write HTML, render video, built for agents. Apache 2.0. The full README, install commands, every skill in the repo and the showcase, with the intro film.",
+      "tags": [
+        "Video",
+        "HTML to video",
+        "Open source",
+        "Agent skills",
+        "Claude Code",
+        "Codex"
+      ]
     }
   ]
 }

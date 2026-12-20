@@ -202,6 +202,228 @@
       "original": "https://pbs.twimg.com/amplify_video_thumb/2131468268355637248/img/okEkGGGRp1eaJiaX.jpg",
       "kind": "poster",
       "entry": "e03"
+    },
+    {
+      "path": "docs/media/e04-21-repos.mp4",
+      "original": "https://video.twimg.com/amplify_video/2134326635570593792/vid/avc1/1440x1800/q2eBmuqUeqOxZ2jH.mp4?tag=29",
+      "kind": "video",
+      "entry": "e04",
+      "title": "21 repos video",
+      "poster": "docs/media/e04-21-repos-poster.jpg"
+    },
+    {
+      "path": "docs/media/e04-21-repos-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2134326635570593792/img/hUWCaomOeF32XHVf.jpg",
+      "kind": "poster",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-cover.jpg",
+      "original": "https://pbs.twimg.com/media/HZgPFFYXoAEV9Ry.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-embed-01-openai.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131461993253273600/vid/avc1/1280x720/2kckLYsN-AznlCTa.mp4",
+      "kind": "video",
+      "entry": "e04",
+      "title": "Video from @OpenAI",
+      "poster": "docs/media/e04-embed-01-openai-poster.jpg"
+    },
+    {
+      "path": "docs/media/e04-embed-01-openai-poster.jpg",
+      "original": "https://pbs.twimg.com/media/HZSqUCta8AA8gsE.jpg",
+      "kind": "poster",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-embed-02-xikhar.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131709398519336960/vid/avc1/1280x720/c-f-bb_xi-Gcy9oB.mp4?tag=29",
+      "kind": "video",
+      "entry": "e04",
+      "title": "Video from @xikhar",
+      "poster": "docs/media/e04-embed-02-xikhar-poster.jpg"
+    },
+    {
+      "path": "docs/media/e04-embed-02-xikhar-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+      "kind": "poster",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-01.jpg",
+      "original": "https://pbs.twimg.com/media/HZgQ4ZvWkAAipyu.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-02.jpg",
+      "original": "https://pbs.twimg.com/media/HZgRNT7XcAEMP1G.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-03.jpg",
+      "original": "https://pbs.twimg.com/media/HZgRwWZWwAA0Cca.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-04.jpg",
+      "original": "https://pbs.twimg.com/media/HZgSDZSXUAA7fY2.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-05.jpg",
+      "original": "https://pbs.twimg.com/media/HZgSNx3XgAATQpJ.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-embed-03-mattshumer_.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131474037519921152/vid/avc1/1370x720/w5ZN8EPeNHnAzvOS.mp4?tag=29",
+      "kind": "video",
+      "entry": "e04",
+      "title": "Video from @mattshumer_",
+      "poster": "docs/media/e04-embed-03-mattshumer_-poster.jpg"
+    },
+    {
+      "path": "docs/media/e04-embed-03-mattshumer_-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131474037519921152/img/wh2qEhDb9W9OmStM.jpg",
+      "kind": "poster",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-embed-04-earthtojake.mp4",
+      "original": "https://video.twimg.com/amplify_video/2131869786107748352/vid/avc1/1280x720/dpoPxcD1oezsca3R.mp4?tag=29",
+      "kind": "video",
+      "entry": "e04",
+      "title": "Video from @earthtojake",
+      "poster": "docs/media/e04-embed-04-earthtojake-poster.jpg"
+    },
+    {
+      "path": "docs/media/e04-embed-04-earthtojake-poster.jpg",
+      "original": "https://pbs.twimg.com/amplify_video_thumb/2131869786107748352/img/g8iJ6e3PDicT60cV.jpg",
+      "kind": "poster",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-06.jpg",
+      "original": "https://pbs.twimg.com/media/HZgTUJ1WoAAMFpB.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-07.jpg",
+      "original": "https://pbs.twimg.com/media/HZgUqIPXcAAlMKS.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-08.jpg",
+      "original": "https://pbs.twimg.com/media/HZgiSUpWMAAoB9k.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-09.jpg",
+      "original": "https://pbs.twimg.com/media/HZgilVlWAAAa0yO.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e04-course-10.jpg",
+      "original": "https://pbs.twimg.com/media/HZgjRhMWQAAPkpa.jpg",
+      "kind": "image",
+      "entry": "e04"
+    },
+    {
+      "path": "docs/media/e05-hyperframes-studio-intro.mp4",
+      "original": "https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4",
+      "kind": "video",
+      "entry": "e05",
+      "title": "HyperFrames Studio intro",
+      "poster": "docs/media/e05-hyperframes-studio-intro-poster.webp"
+    },
+    {
+      "path": "docs/media/e05-hyperframes-studio-intro-poster.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp",
+      "kind": "poster",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-3d-one-take-trailer-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/3d-one-take-trailer-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-3d-type-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/3d-type-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-captions-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-edit-your-own-footage-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-faceless-explainer-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/faceless-explainer-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-flat-cartoon-explainer-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/flat-cartoon-explainer-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-generative-motion-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/generative-motion-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-launch-from-website-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-real-ui-newspaper-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/real-ui-newspaper-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-remake-any-video-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-remotion-ported-voxels-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/remotion-ported-voxels-v1.webp",
+      "kind": "image",
+      "entry": "e05"
+    },
+    {
+      "path": "docs/media/e05-script-based-editing-v1.webp",
+      "original": "https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp",
+      "kind": "image",
+      "entry": "e05"
     }
   ]
 }

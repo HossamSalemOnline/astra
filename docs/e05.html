@@ -1,0 +1,679 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>HyperFrames is open source: HeyGen&#x27;s AI video editor and HTML-to-video framework</title><meta name="robots" content="noindex"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet"><style>
+:root{--bg:#0a0c10;--panel:#11151b;--panel2:#171c24;--line:#252c37;--ink:#eef2f7;--muted:#9aa6b5;
+--accent:#38bdf8;--accent2:#fbbf24;--mustard:#7dd3fc;--cream:#e2e8f0;--radius:16px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:radial-gradient(1200px 600px at 80% -10%,#0b2545 0%,transparent 60%),var(--bg);
+color:var(--ink);font:17px/1.7 Inter,system-ui,-apple-system,Segoe UI,sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--mustard);text-decoration:none}a:hover{text-decoration:underline}
+.nav{position:sticky;top:0;z-index:10;backdrop-filter:blur(12px);background:rgba(14,10,9,.78);border-bottom:1px solid var(--line)}
+.nav .in{max-width:1180px;margin:auto;display:flex;align-items:center;gap:22px;padding:14px 22px;flex-wrap:wrap}
+.brand{font-family:'Bricolage Grotesque',Inter,sans-serif;font-weight:800;font-size:19px;color:var(--ink)}
+.brand b{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.nav a.l{color:var(--muted);font-size:15px;font-weight:500}.nav a.l.on,.nav a.l:hover{color:var(--ink);text-decoration:none}
+.nav .sp{flex:1}
+h1,h2,h3,h4{font-family:'Bricolage Grotesque',Inter,sans-serif;line-height:1.15;letter-spacing:-.015em}
+h1{font-size:clamp(34px,5vw,56px);margin:.2em 0 .4em}
+h2{font-size:30px;margin:2.2em 0 .6em;padding-top:.4em}
+h3{font-size:22px;margin:1.8em 0 .5em;color:var(--cream)}h4{font-size:18px;margin:1.6em 0 .4em;color:var(--mustard)}
+.grad{background:linear-gradient(90deg,var(--accent),var(--accent2));-webkit-background-clip:text;background-clip:text;color:transparent}
+.wrap{max-width:1180px;margin:auto;padding:0 22px}
+.layout{display:grid;grid-template-columns:minmax(0,1fr) 240px;gap:56px;max-width:1180px;margin:auto;padding:40px 22px 100px}
+.doc{max-width:780px;min-width:0}
+.toc{position:sticky;top:84px;align-self:start;max-height:calc(100vh - 110px);overflow:auto;font-size:14px;border-left:1px solid var(--line);padding-left:18px}
+.toc b{display:block;color:var(--muted);font-size:12px;letter-spacing:.12em;text-transform:uppercase;margin-bottom:10px}
+.toc a{display:block;color:var(--muted);padding:4px 0;line-height:1.35}.toc a:hover{color:var(--ink);text-decoration:none}
+@media(max-width:980px){.layout{grid-template-columns:1fr}.toc{display:none}}
+p,li,td{color:#eadcc6;overflow-wrap:anywhere}strong{color:var(--ink)}
+hr{border:0;height:1px;background:linear-gradient(90deg,transparent,var(--line),transparent);margin:48px 0}
+blockquote{margin:22px 0;padding:14px 20px;border-left:3px solid var(--accent);background:var(--panel);border-radius:0 12px 12px 0;color:var(--muted)}
+blockquote p{margin:.3em 0;color:#e2d3bd}
+code{font-family:'JetBrains Mono',ui-monospace,Menlo,monospace;font-size:.88em;background:var(--panel2);border:1px solid var(--line);padding:.1em .4em;border-radius:6px}
+pre{position:relative;background:#120d0c;border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;overflow:auto;line-height:1.55}
+pre code{background:none;border:0;padding:0;font-size:13.5px;color:#f1e2cb;white-space:pre-wrap;word-break:break-word}
+.copy{position:absolute;top:10px;right:10px;font:600 12px Inter,sans-serif;color:var(--ink);background:var(--panel2);border:1px solid var(--line);border-radius:8px;padding:6px 10px;cursor:pointer;opacity:.85}
+.copy:hover{opacity:1;border-color:var(--accent)}
+table{width:100%;border-collapse:separate;border-spacing:0;margin:22px 0;font-size:15px;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:block;overflow-x:auto}
+th,td{padding:11px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+th{background:var(--panel2);color:var(--cream);font-weight:600;white-space:nowrap}
+tr:last-child td{border-bottom:0}tbody tr:nth-child(even) td{background:rgba(255,255,255,.015)}
+img{max-width:100%;border-radius:12px}
+figure{margin:30px 0}figure img{display:block;margin:auto;border:1px solid var(--line)}
+figure.video video{display:block;width:100%;border-radius:var(--radius);border:1px solid var(--line);background:#000;box-shadow:0 20px 60px rgba(0,0,0,.45)}
+figure.video.tall video{max-height:78vh;width:auto;max-width:100%;margin:auto}
+figcaption{text-align:center;font-size:14px;color:var(--muted);margin-top:10px}
+figcaption a{font-weight:600}
+.hero{position:relative;border-radius:28px;overflow:hidden;margin:36px 0 18px;border:1px solid var(--line)}
+.hero img{display:block;width:100%;border-radius:0}
+.hero-copy{padding:40px 0 10px;max-width:820px}
+.hero-copy p.lead{font-size:20px;color:var(--muted)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:14px;margin:30px 0}
+.stat{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.stat b{display:block;font:800 30px 'Bricolage Grotesque',Inter,sans-serif;color:var(--ink)}
+.stat span{color:var(--muted);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px;margin:26px 0 10px}
+.card{display:block;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:26px;color:var(--ink);transition:.2s}
+.card:hover{transform:translateY(-3px);border-color:var(--accent);text-decoration:none}
+.card .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.card h3{margin:.4em 0 .3em;color:var(--ink)}.card p{color:var(--muted);margin:0;font-size:15px}
+.gallery{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:18px;margin-top:22px}
+.gallery .g{background:var(--panel);border:1px solid var(--line);border-radius:18px;overflow:hidden}
+.gallery video{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;background:#000}
+.gallery .g.tall video{aspect-ratio:4/5}
+.gallery .t{padding:12px 14px}.gallery .t b{display:block}.gallery .t span{font-size:13.5px;color:var(--muted)}
+.foot{border-top:1px solid var(--line);color:var(--muted);font-size:13.5px;text-align:center;padding:30px 22px 50px}
+.pill{display:inline-block;font-size:12.5px;padding:4px 10px;border-radius:999px;border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
+
+.entry{display:grid;grid-template-columns:220px 1fr;gap:22px;background:linear-gradient(180deg,var(--panel2),var(--panel));border:1px solid var(--line);border-radius:22px;padding:18px;color:var(--ink);margin-bottom:18px;transition:.2s}
+.entry:hover{border-color:var(--accent);text-decoration:none;transform:translateY(-2px)}
+.entry img{width:100%;height:150px;object-fit:cover;border-radius:14px}
+.entry.nocover{grid-template-columns:1fr}
+.entry .k{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent)}
+.entry h3{margin:.3em 0 .4em;color:var(--ink)}.entry p{color:var(--muted);margin:.2em 0 .6em;font-size:15px}
+@media(max-width:700px){.entry{grid-template-columns:1fr}.entry img{height:180px}}
+.tag{display:inline-block;font-size:12px;padding:3px 9px;border-radius:999px;background:var(--panel2);border:1px solid var(--line);color:var(--muted);margin:0 6px 6px 0}
+.hero-grad{border-radius:28px;border:1px solid var(--line);padding:56px 40px;margin:36px 0 10px;background:radial-gradient(600px 300px at 85% 20%,rgba(56,189,248,.28),transparent 70%),radial-gradient(500px 260px at 10% 110%,rgba(251,191,36,.16),transparent 70%),linear-gradient(180deg,var(--panel2),var(--panel))}
+</style></head><body>
+<nav class="nav"><div class="in"><a class="brand" href="index.html"><b>Astra</b></a><span class="sp"></span><a class="l" href="index.html" title="Home">Home</a><a class="l" href="e01.html" title="Cinetic v3: a motion design skill for Codex and Claude Code">E01</a><a class="l" href="e02.html" title="TasteSkill v2.6: better layouts, a copywriting skill and clean designs">E02</a><a class="l" href="e03.html" title="20 GitHub repos that turn GPT-6.3 Astra into an anime studio">E03</a><a class="l" href="e04.html" title="21 GitHub repos that make GPT-6.3 Astra videos look better than real ones">E04</a><a class="l on" href="e05.html" title="HyperFrames is open source: HeyGen&#x27;s AI video editor and HTML-to-video framework">E05</a><a class="l" href="repos.html" title="All repos">All repos</a><a class="l" href="sources.html" title="Sources">Sources</a></div></nav>
+<div class="layout"><article class="doc"><h1 id="hyperframes-is-open-source-heygens-ai-video-editor-and-html-to-video-framework">HyperFrames is open source: HeyGen's AI video editor and HTML-to-video framework</h1>
+<ul>
+<li><strong>Repo:</strong> <a href="https://github.com/heygen-com/hyperframes">heygen-com/hyperframes</a> · <strong>Apache 2.0</strong> · by HeyGen</li>
+<li><strong>Read:</strong> 20 Dec 2026, at commit <a href="https://github.com/heygen-com/hyperframes/commit/1bdf01f41ccef250a623749bc37160789a627c18"><code>1bdf01f</code></a> · releases from README.md to v0.10.57.md in <code>releases/</code></li>
+<li><strong>Docs:</strong> <a href="https://hyperframes.heygen.com/introduction">hyperframes.heygen.com</a> · <strong>App:</strong> <a href="https://hyperframes.studio">hyperframes.studio</a></li>
+<li><strong>Also listed in:</strong> <a href="e04.html">E04, 21 repos for Astra videos</a></li>
+</ul>
+<h2 id="the-intro-film">The intro film</h2>
+<figure class="video"><video controls playsinline preload="none" poster="https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp"><source src="https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4" type="video/mp4"></video><figcaption>HyperFrames Studio intro · <a href="https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4">MP4</a></figcaption></figure>
+
+<h2 id="install-verbatim-from-the-readme">Install (verbatim from the README)</h2>
+<p><strong>Give your coding agent the skills:</strong></p>
+<pre><code class="language-bash">npx skills add heygen-com/hyperframes
+</code></pre>
+<p>Full options (Claude Code plugin, CLI by hand, OpenCode) are in the README below.</p>
+<h2 id="the-skills-in-the-repo">The skills in the repo</h2>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>What it does (from its SKILL.md)</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>figma</code></td>
+<td>Bring Figma into a HyperFrames video - rendered assets, brand tokens, components, storyboard frames as reconstructed motion (frames read as states, not slides), shaders and connector-assisted motion. Use when the person asks to use a Figma design, frame, logo or brand in a video; a bare figma.com link is not that ask.</td>
+</tr>
+<tr>
+<td><code>hyperframes</code></td>
+<td>Read first to make, edit, animate or render any video with HyperFrames (HTML rendered to video), including launch films, explainers, music videos, charts, maps, vertical clips, title cards, captions and overlays. Holds the render contract, the work loop and what each kind of video needs.</td>
+</tr>
+<tr>
+<td><code>hyperframes-cli</code></td>
+<td>HyperFrames CLI - scaffold, check frames, edit timelines, preview, render, share and project history; read JSON and recover from failures.</td>
+</tr>
+<tr>
+<td><code>hyperframes-registry</code></td>
+<td>About 450 ready-made HyperFrames blocks and components installed as editable source - transitions, overlays, titles, kinetic type, captions, charts, map overlays, 3D, camera moves. Use it before hand-building any named visual (CRT scanlines, glitch, film grain, a chart); also for hyperframes add and catalog.</td>
+</tr>
+<tr>
+<td><code>media-use</code></td>
+<td>Get or make any media for a HyperFrames video - music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks - with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull, or should be stylized or hidden.</td>
+</tr>
+<tr>
+<td><code>remotion-to-hyperframes</code></td>
+<td>Bring existing video code or footage into HyperFrames and verify it frame by frame against the original - Remotion first, also Motion Canvas, Lottie, Three.js, p5.js, canvas or plain HTML/CSS animation, or renders from Manim, After Effects or Blender. Use to port, convert, migrate or reuse work made with another tool.</td>
+</tr>
+<tr>
+<td><code>reverse-any-video</code></td>
+<td>Rebuild any video file as an editable HyperFrames project - motion graphics, talking heads, live action or AI-generated footage - checked against the original frame by frame. Use to reverse, recreate, remake, replicate or copy a video, or 「复刻这个视频」「照着这个视频做一个」.</td>
+</tr>
+<tr>
+<td><code>slideshow</code></td>
+<td>Build a HyperFrames slideshow to present live - slides, fragment reveals, branching hotspots and presenter mode with speaker notes, served by <code>hyperframes present</code> - or turn an existing page into one. Use when the person wants a deck or presentation rather than a rendered video.</td>
+</tr>
+<tr>
+<td><code>style-sampling</code></td>
+<td>Make a new episode in a proven video style - Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime - on the person's topic. Use for "an episode of", "in the style of", "sample this style", 「用这个风格做一集」. One video to copy is reverse-any-video.</td>
+</tr>
+</tbody>
+</table>
+<hr />
+<h2 id="the-full-readme-verbatim-links-made-absolute">The full README (verbatim, links made absolute)</h2>
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/logo/dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/logo/light.svg">
+    <img alt="HyperFrames" src="https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/logo/light.svg" width="300">
+  </picture>
+</p>
+
+<p align="center">
+  <a href="https://skills.sh/heygen-com/hyperframes"><img src="https://img.shields.io/endpoint?style=flat&url=https%3A%2F%2Fskills.sh%2Fapi%2Fbadge%2Fheygen-com%2Fhyperframes" alt="Skills downloads"></a>
+  <a href="https://www.star-history.com/heygen-com/hyperframes"><picture><source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/badge?repo=heygen-com/hyperframes&type=rank&theme=dark"><img alt="GitHub top repository global rank" src="https://api.star-history.com/badge?repo=heygen-com/hyperframes&type=rank" height="36"></picture></a>
+  <a href="https://www.npmjs.com/package/hyperframes"><img src="https://img.shields.io/npm/v/hyperframes.svg?style=flat" alt="npm version"></a>
+  <a href="https://www.npmjs.com/package/hyperframes"><img src="https://img.shields.io/npm/dm/hyperframes.svg?style=flat" alt="npm downloads"></a>
+  <a href="https://github.com/heygen-com/hyperframes/blob/main/LICENSE"><img src="https://img.shields.io/badge/license-Apache%202.0-blue.svg" alt="License"></a>
+  <a href="https://nodejs.org"><img src="https://img.shields.io/badge/node-%3E%3D22.19-brightgreen" alt="Node.js"></a>
+  <a href="https://discord.gg/fzbdWyjphr"><img src="https://img.shields.io/badge/Discord-Join-5865F2?logo=discord&logoColor=white" alt="Discord"></a>
+</p>
+
+<p align="center"><b>The open-source AI video editor: create, edit, remake.</b></p>
+
+<p align="center">Write HTML. Render video. Built for agents.</p>
+
+<p align="center">
+  <a href="https://hyperframes.studio/agent?src=github-readme-top&utm_source=github&utm_medium=readme&utm_content=top"><img src="https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/try-in-browser.svg" height="56" alt="Try it free in your browser"></a>&nbsp;&nbsp;
+  <a href="https://hyperframes.studio/studio/download?src=github-readme-download-top&utm_source=github&utm_medium=readme&utm_content=download-top"><img src="https://raw.githubusercontent.com/heygen-com/hyperframes/main/docs/readme/download-app.svg" height="56" alt="Download for Mac, Windows and Linux"></a>
+</p>
+
+<p align="center">
+  <a href="https://hyperframes.heygen.com/quickstart?utm_source=github&utm_medium=readme">Quickstart</a> ·
+  <a href="https://hyperframes.heygen.com/examples?utm_source=github&utm_medium=readme">Showcase</a> ·
+  <a href="https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&utm_medium=readme">Catalog</a> ·
+  <a href="https://hyperframes.heygen.com/introduction?utm_source=github&utm_medium=readme">Docs</a> ·
+  <a href="https://discord.gg/fzbdWyjphr">Discord</a> ·
+  <a href="https://x.com/HyperFrames_">X</a> ·
+  <a href="https://www.youtube.com/@HyperFrames_Official">YouTube</a>
+</p>
+
+<p align="center"><a href="https://static.heygen.ai/hyperframes-oss/site/studio-launch-nib-sf-audio.mp4"><picture><source type="image/avif" srcset="https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-26s-v3.avif"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/hero-studio-intro-v1.webp" width="800" alt="HyperFrames Studio, the AI video editor: ask for a launch video, get an editable project, then mark one word and the agent changes just that"></picture></a></p>
+
+<p>HyperFrames is HeyGen's AI video editor for people and agents. Describe a video, bring your own footage, or remake a video you love, and get a real project you can change down to the frame: ask for a bigger title, a faster cut or new captions, and it changes just that.</p>
+<p>Underneath, HyperFrames is a free, open-source framework (Apache 2.0) for turning HTML, CSS, JavaScript, media and seekable animations into deterministic MP4 videos. Use it locally with the CLI, from AI coding agents like Claude Code, Codex and Cursor with skills, or as the rendering core behind hosted authoring workflows. No React required.</p>
+<h3 id="four-ways-to-use-it">Four ways to use it</h3>
+<table>
+<thead>
+<tr>
+<th></th>
+<th>Best for</th>
+<th>Start</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><strong>HyperFrames Studio in your browser</strong></td>
+<td>Anyone, no code, nothing to install. Describe a video or drop in your footage, and the built-in HyperFrames agent makes and edits it. Sign in with a free HeyGen account.</td>
+<td><a href="https://hyperframes.studio/agent?src=github-readme-ways-web&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=ways-web">Try it free in your browser</a></td>
+</tr>
+<tr>
+<td><strong>HyperFrames Studio app</strong></td>
+<td>The same editor as an app on your computer. Edit by typing or pointing, with the built-in agent or your own Claude Code or Codex.</td>
+<td><a href="https://hyperframes.studio/studio/download?src=github-readme-ways-desktop&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=ways-desktop">Download for Mac, Windows or Linux</a> (free plan)</td>
+</tr>
+<tr>
+<td><strong>Your coding agent or the CLI</strong></td>
+<td>Claude Code, Codex, Cursor, Gemini CLI and other agents, or the <code>hyperframes</code> CLI by hand.</td>
+<td><code>npx skills add heygen-com/hyperframes</code></td>
+</tr>
+<tr>
+<td><strong>Claude, ChatGPT or Grok</strong> (beta)</td>
+<td>Making a video in a chat, nothing to install. ChatGPT: Business, Enterprise and Edu workspaces.</td>
+<td>Connect <a href="https://hyperframes.heygen.com/guides/mcp?utm_source=github&amp;utm_medium=readme">HyperFrames by HeyGen</a>, listed in <a href="https://claude.com/connectors/hyperframes-heygen">Claude's connector directory</a></td>
+</tr>
+</tbody>
+</table>
+<p><a href="https://hyperframes.studio/download?src=github-readme-plans-studio&amp;utm_source=github&amp;utm_medium=readme&amp;utm_content=plans-studio">HyperFrames Studio</a> has a free plan, in the browser and in the app, with the HyperFrames agent included; a new web account gets up to 20,000 credits once. <a href="https://hyperframes.studio/pricing?utm_source=github&amp;utm_medium=readme&amp;utm_content=plans-pricing">Pro</a> ($25 a month) adds top video, image, voice and music models (HeyGen Video 1, Seedance 2.5, Lyria 3 Pro and more) and 25,000 credits a month.</p>
+<h3 id="made-with-hyperframes">Made with HyperFrames</h3>
+<table>
+<tr><td align="center" valign="bottom"><a href="https://x.com/HyperFrames_/status/2113670541274144802"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/script-based-editing-v1.webp" width="195" alt="Editing a talking-head video by editing its script in HyperFrames Studio"></a><br><b>Script-based editing</b></td><td align="center" valign="bottom"><a href="https://x.com/liu8in/status/2123562606535565629"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/edit-your-own-footage-v1.webp" width="195" alt="A creator's own phone footage edited into a finished social video with HyperFrames"></a><br><b>Edit your own footage</b></td><td align="center" valign="bottom"><a href="https://x.com/HyperFrames_/status/2112960682526490691"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/captions-v1.webp" width="195" alt="Animated captions added to a talking-head video with HyperFrames"></a><br><b>Captions on your video</b></td><td align="center" valign="bottom"><a href="https://x.com/HyperFrames_/status/2110784695634178256"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/remake-any-video-v1.webp" width="195" alt="A video rebuilt as an editable HyperFrames project, then changed"></a><br><b>Remake any video</b></td></tr>
+<tr><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/website-to-launch-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/launch-from-website-v1.webp" width="195" alt="Product launch video built from a company's website with HyperFrames"></a><br><b>Launch video from your website</b></td><td align="center" valign="bottom"><a href="https://x.com/WaterrrMiao/status/2114585876160455057"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/faceless-explainer-v1.webp" width="195" alt="Faceless YouTube explainer made with HyperFrames"></a><br><b>Faceless explainer</b></td><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/readme/2026-11/films/flat-cartoon-explainer-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/flat-cartoon-explainer-v1.webp" width="195" alt="Flat cartoon explainer video about the Sun made with HyperFrames"></a><br><b>Flat cartoon explainer</b></td><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/real-ui-newspaper-1969-v2.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/real-ui-newspaper-v1.webp" width="195" alt="Motion graphics built from a real 1969 newspaper front page with HyperFrames"></a><br><b>Real-UI motion graphics</b></td></tr>
+<tr><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/cartoon-frameys-launch-one-take-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/3d-one-take-trailer-v1.webp" width="195" alt="3D one-take launch trailer made with HyperFrames"></a><br><b>3D one-take trailer</b></td><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/readme/2026-11/films/3d-type-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/3d-type-v1.webp" width="195" alt="Kinetic 3D typography made with HyperFrames"></a><br><b>3D type</b></td><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/remotion-to-hyperframes-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/remotion-ported-voxels-v1.webp" width="195" alt="A Remotion project with 3D voxels, ported to HyperFrames"></a><br><b>Remotion project, ported</b></td><td align="center" valign="bottom"><a href="https://static.heygen.ai/hyperframes-oss/homepage/showcase/hq/generative-replica-v1.mp4"><img src="https://static.heygen.ai/hyperframes-oss/readme/2026-11/generative-motion-v1.webp" width="195" alt="Generative motion design made with HyperFrames"></a><br><b>Generative motion</b></td></tr>
+</table>
+
+<p>Click any clip to watch it with sound.</p>
+<h3 id="what-you-can-make">What you can make</h3>
+<table>
+<thead>
+<tr>
+<th>Video</th>
+<th>How</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Branded UGC videos for TikTok and Instagram from your own phone clips: captions, music, text hooks, fast client revisions</td>
+<td>The Studio app: drop in your footage, then edit by typing or pointing</td>
+</tr>
+<tr>
+<td>Video podcast episodes: line up a multi-camera recording, cut to whoever is talking, clean up the sound, add captions</td>
+<td>The Studio app's podcast edit</td>
+</tr>
+<tr>
+<td>Product demos, tutorials, launch videos and feature announcements, from your website or a screen recording</td>
+<td>Paste your URL into the Studio app, or ask your agent</td>
+</tr>
+<tr>
+<td>Explainer and faceless YouTube episodes from your topic, script or voiceover</td>
+<td>Ask for one; <a href="https://github.com/heygen-com/hyperframes/blob/main/skills/style-sampling"><code>/style-sampling</code></a> for five proven series styles</td>
+</tr>
+<tr>
+<td>Remake a video you love, then make it yours</td>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/skills/reverse-any-video"><code>/reverse-any-video</code></a></td>
+</tr>
+<tr>
+<td>Social videos with kinetic captions, overlays, and music</td>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/skills/hyperframes"><code>/hyperframes</code></a> with the <a href="https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&amp;utm_medium=readme">catalog</a></td>
+</tr>
+<tr>
+<td>Data visualizations, chart races, and map animations</td>
+<td>Catalog blocks for charts and maps</td>
+</tr>
+<tr>
+<td>PR walkthroughs and changelog videos with animated code diffs, narration, and captions</td>
+<td>Point your agent at the pull request</td>
+</tr>
+<tr>
+<td>Docs-to-video and site-tour explainers</td>
+<td>Give your agent the document or link</td>
+</tr>
+<tr>
+<td>Motion graphics with code instead of After Effects, reusable in automated content pipelines</td>
+<td>The CLI, cloud render or AWS Lambda</td>
+</tr>
+<tr>
+<td>Decks with presenter mode</td>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/skills/slideshow"><code>/slideshow</code></a></td>
+</tr>
+<tr>
+<td>Motion from a Figma file</td>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/skills/figma"><code>/figma</code></a></td>
+</tr>
+<tr>
+<td>A Remotion project, ported</td>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/skills/remotion-to-hyperframes"><code>/remotion-to-hyperframes</code></a></td>
+</tr>
+</tbody>
+</table>
+<p>By job: <a href="https://hyperframes.heygen.com/tools/ai-video-editor?utm_source=github&amp;utm_medium=readme">AI video editor</a> · <a href="https://hyperframes.heygen.com/tools/animated-captions?utm_source=github&amp;utm_medium=readme">animated captions</a> · <a href="https://hyperframes.heygen.com/tools/add-text-to-video?utm_source=github&amp;utm_medium=readme">add text to video</a> · <a href="https://hyperframes.heygen.com/tools/ai-motion-graphics?utm_source=github&amp;utm_medium=readme">AI motion graphics</a> · <a href="https://hyperframes.heygen.com/tools/html-to-video?utm_source=github&amp;utm_medium=readme">HTML to MP4</a> · <a href="https://hyperframes.heygen.com/tools/lottie-to-mp4?utm_source=github&amp;utm_medium=readme">Lottie to MP4</a> · <a href="https://hyperframes.heygen.com/tools/svg-animation-to-mp4?utm_source=github&amp;utm_medium=readme">SVG to MP4</a></p>
+<p><strong>Community skills</strong> (<a href="https://github.com/heygen-com/hyperframes-community-skills">hyperframes-community-skills</a>, community-maintained, review before use): <code>camera-3d-captions</code> (captions in 3D around a speaker), <code>vox-explainer</code> (collage explainers), <code>p5-paint-animation</code> (handwriting and paint-on), <code>prod-by-claude</code> (live-coded music videos), <code>session-story</code> and <code>day-in-my-life</code> (your agent sessions as films), <code>duo</code> (side-by-side phone memes), <code>x-posting-license</code> (an ID-card video for any X profile).</p>
+<h3 id="quick-start-for-developers">Quick start for developers</h3>
+<p>Using Claude Code, Codex, Cursor, or another coding agent? Install the skills once, then ask your agent to make a video.</p>
+<h4 id="give-your-coding-agent-the-skills-recommended">Give your coding agent the skills (recommended)</h4>
+<pre><code class="language-bash">npx skills add heygen-com/hyperframes     # pick &quot;Core Skills&quot; in the picker
+# or, with no picker (scripts, CI):
+npx hyperframes skills update
+</code></pre>
+<p>Then try: <em>Using <code>/hyperframes</code>, create a 10-second product intro with a fade-in title, a background video, and subtle background music.</em></p>
+<h4 id="agent-skills-marketplace">Agent skills marketplace</h4>
+<p>Primary entry: <a href="https://github.com/heygen-com/hyperframes/blob/main/agents/plugins/marketplace.json"><code>.agents/plugins/marketplace.json</code></a>. Point any agent that reads that file at this repo, then install <code>hyperframes@hyperframes</code>. Claude Code and Codex manifests are included for those agents; they are not required for the generic marketplace path.</p>
+<pre><code class="language-bash"># Agents that use .agents/plugins/marketplace.json:
+# add heygen-com/hyperframes as a marketplace, then install hyperframes@hyperframes
+
+# Claude Code
+claude plugin marketplace add heygen-com/hyperframes
+claude plugin install hyperframes@hyperframes
+
+# Codex
+codex plugin marketplace add heygen-com/hyperframes
+codex plugin add hyperframes@hyperframes
+</code></pre>
+<p>Cursor, Gemini CLI, Copilot, and updates: see the <a href="https://hyperframes.heygen.com/guides/plugins?utm_source=github&amp;utm_medium=readme">plugin guide</a>.</p>
+<h4 id="by-hand-with-the-cli">By hand, with the CLI</h4>
+<pre><code class="language-bash">npx hyperframes init my-video
+cd my-video
+npx hyperframes preview      # live preview in the browser
+npx hyperframes render       # render to MP4
+</code></pre>
+<p>Requirements: Node.js 22.19+ and FFmpeg. Render in the cloud with <code>hyperframes cloud render</code>, or on your own <a href="https://hyperframes.heygen.com/deploy/aws-lambda?utm_source=github&amp;utm_medium=readme">AWS Lambda</a>.</p>
+<details>
+<summary>Skill install options, updates and the core set (full details)</summary>
+
+#### Claude Code plugin updates
+
+To enable auto-update for the **hyperframes** marketplace, run `claude` in a
+terminal in your project. In Claude Code's terminal UI, run `/plugin`, then select
+**Marketplaces** → **hyperframes** → **Enable auto-update**. Afterward, use
+`/hyperframes:hyperframes`. See the [plugin guide](https://github.com/heygen-com/hyperframes/blob/main/docs/guides/plugins.mdx)
+for Copilot, VS Code, Cursor, Gemini CLI, updates, and migration.
+
+#### Standalone skills (including OpenCode)
+
+> The picker opens with nothing pre-selected — the **Core Skills** group is all you need; `/slideshow`, `/remotion-to-hyperframes`, `/figma` and `/agent-wrapped` install on demand. Without the picker (a script or a CI job), `npx hyperframes skills update` installs exactly the core set, whereas `skills add --all` installs all 10 published skills, community skills included. The six repo-internal skills under `.claude/skills` / `.agents/skills` are excluded by default. `npx hyperframes skills` installs every published skill except community skills such as `/agent-wrapped`, which install by name: `npx hyperframes skills update agent-wrapped`.
+>
+> `skills add` resolves the skills.sh registry blob, which can lag `main` by hours. `npx hyperframes skills update` installs the skills from the release tag that matches your CLI version, so they match the CLI that runs them.
+
+Run project-local installs from your video project's directory. From a HyperFrames
+checkout, use `npx hyperframes skills update` for a global install instead: a
+project-local installer target can overlap the tracked `skills/` source and
+overwrite uncommitted edits. See [contributor setup](https://github.com/heygen-com/hyperframes/blob/main/CONTRIBUTING.md#getting-started).
+
+</details>
+
+<p>The skills teach agents the HyperFrames production loop: plan the video, write valid HTML, wire seekable animations, add media, lint, preview, and render. They work with Claude Code, Codex, Cursor, Gemini CLI, IBM Bob, and other coding agents that support skills.</p>
+<h4 id="share-a-video-for-review">Share a video for review</h4>
+<p>Sign in with <code>npx hyperframes auth login</code>, then run <code>npx hyperframes share</code> to
+choose who can open the rendered review. Use <code>share --update</code> when edits should
+become a new version and <code>share --manage</code> for web settings. CLI and Desktop use
+the same sharing system and five free projects per workspace. Existing legacy
+published links remain reachable.</p>
+<h3 id="skills">Skills</h3>
+<p>HyperFrames ships 10 skills. Make any video by asking for it; the <code>/hyperframes</code> skill carries the contract and the references (film, captions, overlays, motion, look). Read it first.</p>
+<p>The <strong>core set</strong> below is what <code>npx hyperframes skills update</code> installs and what the picker lists as "Core Skills". Install one skill with <code>npx skills add heygen-com/hyperframes --skill &lt;name&gt;</code>, or all 10 skills with <code>--all</code>. A non-interactive or agent run of <code>npx skills add</code> without <code>--skill</code> installs all 10 skills. <code>npx hyperframes init</code> adds the core set only when it is missing and never touches a skill you already have; on-demand skills install with <code>npx hyperframes skills update &lt;name&gt;</code>.</p>
+<h4 id="core-set">Core set</h4>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Use when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/hyperframes</code></td>
+<td><strong>Read first</strong> for any request to make, edit, animate or render a video, motion graphic, captions or overlays with HyperFrames (HTML rendered to video). Holds the render contract and the work loop, and points to the references for format, motion, look, captions, whole films and storyboards.</td>
+</tr>
+<tr>
+<td><code>/hyperframes-cli</code></td>
+<td>The HyperFrames CLI by job — scaffold, check, look at frames, edit the timeline, preview, render locally or in the cloud, share, project history — plus reading its JSON and recovering from build or render failures.</td>
+</tr>
+<tr>
+<td><code>/hyperframes-registry</code></td>
+<td>About 450 ready-made blocks and components installed as editable source — transitions, overlays, titles, kinetic type, captions, charts, maps, 3D, camera moves. Use before hand-building any named visual; also for <code>hyperframes add</code> and <code>catalog</code>.</td>
+</tr>
+<tr>
+<td><code>/media-use</code></td>
+<td>Get or make any media for a video — music, sound effects, images, icons, logos, voiceover, avatar and generated video, transcripts, cutouts, colour grades and looks — with HeyGen or free local tools, and mix placed audio. Also for footage that looks dark, flat or dull.</td>
+</tr>
+<tr>
+<td><code>/reverse-any-video</code></td>
+<td>Rebuilding any video file as an editable HyperFrames project (motion graphics, talking heads, live action, AI-generated footage), checked frame by frame against the original.</td>
+</tr>
+<tr>
+<td><code>/style-sampling</code></td>
+<td>Making a new episode on your topic in one of five proven styles: Collage Explainer, Finance Explainer, Animated Science Explainer, 3D Brand Explainer, 3D True Crime.</td>
+</tr>
+</tbody>
+</table>
+<h4 id="on-demand">On demand</h4>
+<table>
+<thead>
+<tr>
+<th>Skill</th>
+<th>Use when</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>/figma</code></td>
+<td>Bring Figma into a video — rendered assets, brand tokens, components, storyboard frames as reconstructed motion, shaders and connector-assisted motion. Use when you paste a figma.com link.</td>
+</tr>
+<tr>
+<td><code>/slideshow</code></td>
+<td>A presentation, pitch deck or interactive deck — discrete slides, fragment reveals, branching, hotspot navigation, presenter mode with speaker notes. Output is a navigable deck, not a rendered MP4.</td>
+</tr>
+<tr>
+<td><code>/remotion-to-hyperframes</code></td>
+<td>Bringing existing video code or footage into HyperFrames (Remotion first; also Motion Canvas, Lottie, Three.js, canvas, other tools' renders), verified frame by frame.</td>
+</tr>
+<tr>
+<td><code>/agent-wrapped</code></td>
+<td>A personal Wrapped film from your Claude Code, Codex or ChatGPT history.</td>
+</tr>
+</tbody>
+</table>
+<p>Community skills live in <a href="https://github.com/heygen-com/hyperframes/blob/main/skills/community"><code>skills/community/</code></a> and install on demand: they are not in the plugin bundles, and <code>npx hyperframes skills update &lt;name&gt;</code> installs one.</p>
+<p>For visual design handoff workflows, see the <a href="https://hyperframes.heygen.com/guides/design-tools?utm_source=github&amp;utm_medium=readme#start-from-claude-design-or-open-design">Claude Design guide</a> and <a href="https://hyperframes.heygen.com/guides/design-tools?utm_source=github&amp;utm_medium=readme#start-from-claude-design-or-open-design">Open Design guide</a>.</p>
+<p>More from the community: <a href="https://github.com/heygen-com/hyperframes-community-skills">hyperframes-community-skills</a>.</p>
+<h3 id="framemd">Frame.md</h3>
+<p><strong>frame.md — your design system, ready for video.</strong></p>
+<p>Every brand has a <code>design.md</code>. None of them were written for a camera. <code>frame.md</code> is the missing translation layer: it takes your web-context design spec and inverts it for the frame — the same tokens, the same rules, but rewritten so an AI agent can compose a promo video without guessing at scale or reaching for web chrome.</p>
+<p>The output is a <code>DESIGN.md</code> superset your whole toolchain can read. Atoms stay sacred. Composition stays free. Numbers come from the script.</p>
+<table>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://hyperframes.studio/design/biennale-yellow?utm_source=github&utm_medium=readme&utm_content=framemd-biennale-yellow"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/biennale-yellow.png" alt="Biennale Yellow" width="100%"></a>
+      <br><b><a href="https://hyperframes.studio/design/biennale-yellow?utm_source=github&utm_medium=readme&utm_content=framemd-biennale-yellow">Biennale Yellow</a></b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://hyperframes.studio/design/blockframe?utm_source=github&utm_medium=readme&utm_content=framemd-blockframe"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/blockframe.png" alt="BlockFrame" width="100%"></a>
+      <br><b><a href="https://hyperframes.studio/design/blockframe?utm_source=github&utm_medium=readme&utm_content=framemd-blockframe">BlockFrame</a></b>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" align="center">
+      <a href="https://hyperframes.studio/design/blue-professional?utm_source=github&utm_medium=readme&utm_content=framemd-blue-professional"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/blue-professional.png" alt="Blue Professional" width="100%"></a>
+      <br><b><a href="https://hyperframes.studio/design/blue-professional?utm_source=github&utm_medium=readme&utm_content=framemd-blue-professional">Blue Professional</a></b>
+    </td>
+    <td width="50%" align="center">
+      <a href="https://hyperframes.studio/design/bold-poster?utm_source=github&utm_medium=readme&utm_content=framemd-bold-poster"><img src="https://static.heygen.ai/hyperframes-oss/docs/images/design-templates/bold-poster.png" alt="Bold Poster" width="100%"></a>
+      <br><b><a href="https://hyperframes.studio/design/bold-poster?utm_source=github&utm_medium=readme&utm_content=framemd-bold-poster">Bold Poster</a></b>
+    </td>
+  </tr>
+</table>
+
+<p>Browse and remix them all at <a href="https://hyperframes.studio/design?utm_source=github&amp;utm_medium=readme&amp;utm_content=framemd-all">hyperframes.studio/design</a>.</p>
+<h3 id="how-it-works">How It Works</h3>
+<p>Define a video as HTML. Add data attributes for timing and tracks. Use GSAP, CSS, Lottie, Three.js, Anime.js, WAAPI, or your own frame adapter for seekable animation.</p>
+<pre><code class="language-html">&lt;div id=&quot;stage&quot; data-composition-id=&quot;launch&quot; data-start=&quot;0&quot; data-width=&quot;1920&quot; data-height=&quot;1080&quot;&gt;
+  &lt;video
+    class=&quot;clip&quot;
+    data-start=&quot;0&quot;
+    data-duration=&quot;6&quot;
+    data-track-index=&quot;0&quot;
+    src=&quot;https://raw.githubusercontent.com/heygen-com/hyperframes/main/intro.mp4&quot;
+    muted
+    playsinline
+  &gt;&lt;/video&gt;
+
+  &lt;h1 id=&quot;title&quot; class=&quot;clip&quot; data-start=&quot;1&quot; data-duration=&quot;4&quot; data-track-index=&quot;1&quot;&gt;Launch day&lt;/h1&gt;
+
+  &lt;audio
+    data-start=&quot;0&quot;
+    data-duration=&quot;6&quot;
+    data-track-index=&quot;2&quot;
+    data-volume=&quot;0.5&quot;
+    src=&quot;https://raw.githubusercontent.com/heygen-com/hyperframes/main/music.wav&quot;
+  &gt;&lt;/audio&gt;
+
+  &lt;script src=&quot;https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js&quot;&gt;&lt;/script&gt;
+  &lt;script&gt;
+    const tl = gsap.timeline({ paused: true });
+    tl.from(&quot;#title&quot;, { opacity: 0, y: 40, duration: 0.8 }, 1);
+    window.__timelines = window.__timelines || {};
+    window.__timelines.launch = tl;
+  &lt;/script&gt;
+&lt;/div&gt;
+</code></pre>
+<p>Preview instantly in the browser. Render locally or in Docker. The renderer seeks each frame in headless Chrome and encodes the result with FFmpeg, so the same input produces the same video.</p>
+<h3 id="why-hyperframes">Why HyperFrames?</h3>
+<ul>
+<li><strong>HTML-native:</strong> make videos programmatically with HTML, CSS and JavaScript; compositions are HTML files with data attributes. No React requirement, no proprietary timeline format.</li>
+<li><strong>Agent-friendly:</strong> agents already write HTML, and the CLI is non-interactive by default.</li>
+<li><strong>Deterministic:</strong> same input, same frames, same output. Built for CI, regression tests, and automated rendering.</li>
+<li><strong>No build step:</strong> an <code>index.html</code> composition plays as-is and can be previewed directly in the browser.</li>
+<li><strong>Adapter-based animation:</strong> bring GSAP, CSS animations, Lottie, Three.js, Anime.js, WAAPI, or a custom runtime.</li>
+<li><strong>Open source:</strong> Apache 2.0 license, with no per-render fees or commercial-use thresholds.</li>
+</ul>
+<h3 id="hyperframes-vs-remotion">HyperFrames vs Remotion</h3>
+<p>HyperFrames is inspired by <a href="https://www.remotion.dev">Remotion</a>. Both tools render video with headless Chrome and FFmpeg. The main difference is the authoring model: Remotion's bet is React components; HyperFrames' bet is plain HTML that humans and agents can both write easily.</p>
+<table>
+<thead>
+<tr>
+<th></th>
+<th><strong>HyperFrames</strong></th>
+<th><strong>Remotion</strong></th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Authoring</td>
+<td>HTML + CSS + seekable animation</td>
+<td>React components</td>
+</tr>
+<tr>
+<td>Build step</td>
+<td>None; <code>index.html</code> plays as-is</td>
+<td>Bundler required</td>
+</tr>
+<tr>
+<td>Agent handoff</td>
+<td>Plain HTML files</td>
+<td>JSX / React project</td>
+</tr>
+<tr>
+<td>Library-clock animations</td>
+<td>Seekable, frame-accurate via adapters</td>
+<td>Wall-clock animation patterns need care</td>
+</tr>
+<tr>
+<td>Distributed rendering</td>
+<td>Local and AWS Lambda render paths</td>
+<td>Remotion Lambda, mature cloud renderer</td>
+</tr>
+<tr>
+<td>License</td>
+<td>Apache 2.0</td>
+<td>Source-available Remotion License</td>
+</tr>
+</tbody>
+</table>
+<p>Read the full comparison in the <a href="https://hyperframes.heygen.com/guides/hyperframes-vs-remotion?utm_source=github&amp;utm_medium=readme">HyperFrames vs Remotion guide</a>, or the <a href="https://hyperframes.heygen.com/vs/remotion?utm_source=github&amp;utm_medium=readme">side-by-side comparison page</a>.</p>
+<h3 id="catalog">Catalog</h3>
+<p>Install ready-to-use blocks and components:</p>
+<pre><code class="language-bash">npx hyperframes add flash-through-white   # shader transition
+npx hyperframes add instagram-follow      # social overlay
+npx hyperframes add data-chart            # animated chart
+</code></pre>
+<p>Browse the catalog at <a href="https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&amp;utm_medium=readme">hyperframes.heygen.com/catalog</a>.</p>
+<h3 id="hyperframes-stack">HyperFrames Stack</h3>
+<p>HyperFrames is the open-source rendering engine, plus a growing set of tools around HTML-native video creation.</p>
+<table>
+<thead>
+<tr>
+<th>Piece</th>
+<th>Status</th>
+<th>What it does</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>CLI</td>
+<td>Available</td>
+<td>Scaffold, preview, lint, inspect, and render local video projects</td>
+</tr>
+<tr>
+<td>Core / Engine / Producer</td>
+<td>Available</td>
+<td>Parse compositions, drive headless Chrome, encode video, and mix audio</td>
+</tr>
+<tr>
+<td>Catalog</td>
+<td>Available</td>
+<td>Reusable blocks and components for transitions, overlays, captions, charts, maps, and effects</td>
+</tr>
+<tr>
+<td>Agent skills</td>
+<td>Available</td>
+<td>Teach coding agents the video-production patterns that generic web docs miss</td>
+</tr>
+<tr>
+<td>Browser editor (<code>hyperframes preview</code>)</td>
+<td>Available, evolving</td>
+<td>Preview and edit compositions in the browser: canvas, timeline, keyframes</td>
+</tr>
+<tr>
+<td>AWS Lambda rendering</td>
+<td>Available</td>
+<td>Deploy a distributed render stack and drive renders from your laptop or CI</td>
+</tr>
+<tr>
+<td><a href="https://hyperframes.studio/?utm_source=github&amp;utm_medium=readme&amp;utm_content=stack-studio">hyperframes.studio</a></td>
+<td>Available</td>
+<td>HyperFrames Studio in your browser and as an app for Mac, Windows and Linux, plans and community</td>
+</tr>
+<tr>
+<td><a href="https://hyperframes.studio/design?utm_source=github&amp;utm_medium=readme&amp;utm_content=stack-framemd">frame.md</a></td>
+<td>Available</td>
+<td>Invert your design system for the camera — a DESIGN.md superset an agent can compose video from</td>
+</tr>
+</tbody>
+</table>
+<h3 id="packages">Packages</h3>
+<table>
+<thead>
+<tr>
+<th>Package</th>
+<th>Description</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/cli"><code>hyperframes</code></a></td>
+<td>CLI for creating, previewing, linting, and rendering compositions</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/core"><code>@hyperframes/core</code></a></td>
+<td>Types, parsers, generators, linter, runtime, and frame adapters</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/engine"><code>@hyperframes/engine</code></a></td>
+<td>Seekable page-to-video capture engine using Puppeteer and FFmpeg</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/producer"><code>@hyperframes/producer</code></a></td>
+<td>Full rendering pipeline for capture, encode, and audio mix</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/studio"><code>@hyperframes/studio</code></a></td>
+<td>Browser-based composition editor UI</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/player"><code>@hyperframes/player</code></a></td>
+<td>Embeddable <code>&lt;hyperframes-player&gt;</code> web component</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/shader-transitions"><code>@hyperframes/shader-transitions</code></a></td>
+<td>WebGL shader transitions for compositions</td>
+</tr>
+<tr>
+<td><a href="https://github.com/heygen-com/hyperframes/blob/main/packages/aws-lambda"><code>@hyperframes/aws-lambda</code></a></td>
+<td>AWS Lambda SDK and deployment surface for distributed renders</td>
+</tr>
+</tbody>
+</table>
+<h3 id="documentation">Documentation</h3>
+<p>Full documentation: <a href="https://hyperframes.heygen.com/introduction?utm_source=github&amp;utm_medium=readme">hyperframes.heygen.com/introduction</a></p>
+<ul>
+<li><a href="https://hyperframes.heygen.com/quickstart?utm_source=github&amp;utm_medium=readme">Quickstart</a></li>
+<li><a href="https://hyperframes.heygen.com/examples?utm_source=github&amp;utm_medium=readme">Showcase</a></li>
+<li><a href="https://hyperframes.heygen.com/guides/gsap-animation?utm_source=github&amp;utm_medium=readme">Guides</a></li>
+<li><a href="https://hyperframes.heygen.com/packages/core?utm_source=github&amp;utm_medium=readme">API Reference</a></li>
+<li><a href="https://hyperframes.heygen.com/catalog/blocks/data-chart?utm_source=github&amp;utm_medium=readme">Catalog</a></li>
+<li><a href="https://hyperframes.heygen.com/examples?utm_source=github&amp;utm_medium=readme">Examples</a></li>
+<li><a href="https://hyperframes.heygen.com/deploy/aws-lambda?utm_source=github&amp;utm_medium=readme">AWS Lambda rendering</a></li>
+</ul>
+<h3 id="community">Community</h3>
+<p>HyperFrames is used in production at <a href="https://www.heygen.com?utm_source=github&amp;utm_medium=readme">HeyGen</a>, with community examples from teams like <a href="https://tldraw.com">tldraw</a>, <a href="https://tanstack.com">TanStack</a>, and others in <a href="https://github.com/heygen-com/hyperframes/blob/main/ADOPTERS.md">ADOPTERS.md</a>. Open a PR if your team is using HyperFrames.</p>
+<ul>
+<li>Questions and ideas: <a href="https://discord.gg/fzbdWyjphr">Discord</a></li>
+<li>Bugs and feature requests: <a href="https://github.com/heygen-com/hyperframes/issues">GitHub Issues</a></li>
+<li>User research: <a href="https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ2cSpKoDgmcmRrgekrnrgqmvPT8W6F2Zg6e7MY7IJqaZKwpn_I0NdTHkN390iguMepE_NVg8ezb?gv=true">Book a casual 30-minute conversation with the HyperFrames team</a> — no preparation or sales pitch</li>
+<li>Security reports: <a href="https://github.com/heygen-com/hyperframes/blob/main/SECURITY.md">SECURITY.md</a></li>
+<li>Contributions: <a href="https://github.com/heygen-com/hyperframes/blob/main/CONTRIBUTING.md">CONTRIBUTING.md</a></li>
+<li>Follow along: <a href="https://x.com/HyperFrames_">X</a> · <a href="https://www.youtube.com/@HyperFrames_Official">YouTube</a></li>
+</ul>
+<p><a href="https://www.star-history.com/#heygen-com/hyperframes&amp;Date"><img alt="Star History Chart" src="https://api.star-history.com/svg?repos=heygen-com/hyperframes&amp;type=Date" /></a></p>
+<h3 id="development-note">Development Note</h3>
+<p>The repo uses <a href="https://git-lfs.com">Git LFS</a> for golden regression-test baselines under <code>packages/producer/tests/**/output.mp4</code> (about 240 MB of <code>.mp4</code> files). If you're cloning the full repo for development, install Git LFS first:</p>
+<pre><code class="language-bash"># macOS
+brew install git-lfs
+
+# Ubuntu / Debian
+sudo apt install git-lfs
+
+# Windows
+winget install GitHub.GitLFS
+
+# Then, once per machine
+git lfs install
+</code></pre>
+<p>If you only need source files, you can skip LFS content:</p>
+<pre><code class="language-bash">GIT_LFS_SKIP_SMUDGE=1 git clone https://github.com/heygen-com/hyperframes.git
+</code></pre>
+<h3 id="license">License</h3>
+<p><a href="https://github.com/heygen-com/hyperframes/blob/main/LICENSE">Apache 2.0</a></p></article><aside class="toc"><b>On this page</b><a href="#the-intro-film">The intro film</a><a href="#install-verbatim-from-the-readme">Install (verbatim from the README)</a><a href="#the-skills-in-the-repo">The skills in the repo</a><a href="#the-full-readme-verbatim-links-made-absolute">The full README (verbatim, links made absolute)</a><a href="#four-ways-to-use-it" style="padding-left:12px">Four ways to use it</a><a href="#made-with-hyperframes" style="padding-left:12px">Made with HyperFrames</a><a href="#what-you-can-make" style="padding-left:12px">What you can make</a><a href="#quick-start-for-developers" style="padding-left:12px">Quick start for developers</a><a href="#skills" style="padding-left:12px">Skills</a><a href="#framemd" style="padding-left:12px">Frame.md</a><a href="#how-it-works" style="padding-left:12px">How It Works</a><a href="#why-hyperframes" style="padding-left:12px">Why HyperFrames?</a><a href="#hyperframes-vs-remotion" style="padding-left:12px">HyperFrames vs Remotion</a><a href="#catalog" style="padding-left:12px">Catalog</a><a href="#hyperframes-stack" style="padding-left:12px">HyperFrames Stack</a><a href="#packages" style="padding-left:12px">Packages</a><a href="#documentation" style="padding-left:12px">Documentation</a><a href="#community" style="padding-left:12px">Community</a><a href="#development-note" style="padding-left:12px">Development Note</a><a href="#license" style="padding-left:12px">License</a></aside></div>
+<div class="foot">All archived content © its original authors. Captured for personal reference; follow the source links for the originals.</div>
+<script>
+document.querySelectorAll('pre').forEach(pre=>{const b=document.createElement('button');b.className='copy';b.textContent='Copy';
+b.onclick=()=>{navigator.clipboard.writeText(pre.innerText.replace(/^Copy\n?/,'')).then(()=>{b.textContent='Copied';setTimeout(()=>b.textContent='Copy',1400)})};pre.prepend(b)});
+</script></body></html>
