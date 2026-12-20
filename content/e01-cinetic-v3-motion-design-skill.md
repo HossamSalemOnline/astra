@@ -36,10 +36,6 @@ Meet Cinetic v3, a motion design skill for Codex and Claude Code.
 
 > **Why it's in this hub:** the creator names **Astra 6.3** first among the models Cinetic works best with, alongside Opus 5.5 and Fable 5.2. The credits note that the model list reflects his preferences.
 
-## Replies
-
-The reply scraper returned no results for this thread when it was captured on 18 Dec 2026 (136 replies are shown on X). They can be added on the next capture.
-
 ---
 
 ## What Cinetic v3 is

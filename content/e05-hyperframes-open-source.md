@@ -1,7 +1,7 @@
 # HyperFrames is open source: HeyGen's AI video editor and HTML-to-video framework
 
 - **Repo:** [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) · **Apache 2.0** · by HeyGen
-- **Read:** 20 Dec 2026, at commit [`1bdf01f`](https://github.com/heygen-com/hyperframes/commit/1bdf01f41ccef250a623749bc37160789a627c18) · releases from README.md to v0.10.57.md in `releases/`
+- **Read:** 20 Dec 2026, at commit [`1bdf01f`](https://github.com/heygen-com/hyperframes/commit/1bdf01f41ccef250a623749bc37160789a627c18) · latest release v0.10.57 (20 Dec 2026)
 - **Docs:** [hyperframes.heygen.com](https://hyperframes.heygen.com/introduction) · **App:** [hyperframes.studio](https://hyperframes.studio)
 - **Also listed in:** [E04, 21 repos for Astra videos](e04-21-repos-astra-videos.md)
 

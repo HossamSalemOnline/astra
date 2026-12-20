@@ -19,10 +19,6 @@ Way better layouts, a copywriting skill and clean designs.
 
 https://github.com/Leonxlnx/taste-skill
 
-## Replies
-
-The reply scraper returned no results for this thread when it was captured on 18 Dec 2026 (58 replies are shown on X).
-
 ---
 
 ## What Taste Skill is

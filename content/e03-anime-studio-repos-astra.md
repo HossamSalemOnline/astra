@@ -4,7 +4,7 @@
 - **Posted:** Fri 18 Dec 2026, 08:49 UTC
 - **Source:** https://x.com/elessarxi/status/2133847046826168372
 - **Stats at capture (19 Dec 2026):** 20,411 views · 310 likes · 17 reposts · 1 quote · 9 replies · 493 bookmarks
-- **Captured via:** Apify (`kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` for the post, replies and embedded posts; `xquik/x-article-scraper` for the linked course). All t.co links expanded.
+- **Captured via:** Apify (`kaitoeasyapi/twitter-x-data-tweet-scraper-pay-per-result-cheapest` for the post and embedded posts; `xquik/x-article-scraper` for the linked course). All t.co links expanded.
 - **Also in this entry:** the post it quotes and the full X Article it points to ("read the full GPT-6.3 Astra course below"), with every image and embedded post.
 
 ## The video
@@ -124,25 +124,6 @@ then read the full GPT-6.3 Astra course below ↓
 | 20 | [AnimeGANv2](https://github.com/TachibanaYoshino/AnimeGANv2) (`TachibanaYoshino/AnimeGANv2`) | polish, frames & sound | turns real photos and footage into anime style | 5.4K |
 
 **Start with 3:** ToonCrafter, anime.js, Real-ESRGAN (author's pick).
-
-## Replies
-
-5 of the 9 replies shown on X were returned by the scraper on 19 Dec 2026 (oldest first):
-
-> **@LiquidEdge25** · 18 Dec 10:05 UTC · [link](https://x.com/LiquidEdge25/status/2133866319799820732)  
-> @elessarxi I saw a video where it was done without the code and with it and without it, with it it was very good
-
-> **@elessarxi** · 18 Dec 10:10 UTC · [link](https://x.com/elessarxi/status/2133867464756740430)  
-> @LiquidEdge25 yeah side by side the difference is pretty obvious
-
-> **@noraontrial** · 18 Dec 10:18 UTC · [link](https://x.com/noraontrial/status/2133869453880574057)  
-> @elessarxi didnt know opentoonz came from ghibli version, wild
-
-> **@pixelmind0** · 18 Dec 10:36 UTC · [link](https://x.com/pixelmind0/status/2133874028355977328)  
-> @elessarxi cool list, half of these are desktop apps or web UI libraries though. got a clip actually made with this stack?
-
-> **@yygqdkqk** · 19 Dec 00:47 UTC · [link](https://x.com/yygqdkqk/status/2134088321014087730)  
-> @elessarxi 收到
 
 ---
 
